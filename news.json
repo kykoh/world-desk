@@ -4,6 +4,7 @@
   {
    "id": "cuba-strike",
    "tag": "World",
+   "art": "harbour",
    "place": "Havana",
    "lat": 23.1,
    "lon": -82.4,
@@ -37,6 +38,7 @@
   {
    "id": "chip-bill",
    "tag": "Tech and money",
+   "art": "chip",
    "place": "Washington",
    "lat": 38.9,
    "lon": -77,
@@ -74,6 +76,7 @@
   {
    "id": "megaspeed",
    "tag": "Singapore",
+   "art": "servers",
    "place": "Singapore",
    "lat": 1.35,
    "lon": 103.8,
@@ -111,6 +114,7 @@
   {
    "id": "power-banks",
    "tag": "Singapore",
+   "art": "plane",
    "title": "SIA and Scoot ban power banks above 100Wh from 1 January",
    "short": "The old exception for 100Wh to 160Wh units with airline approval is gone. You can bring two power banks of up to 100Wh each, in cabin baggage only, and you cannot use or charge them on board.",
    "long": [
@@ -132,6 +136,7 @@
   {
    "id": "hormuz",
    "tag": "World",
+   "art": "tanker",
    "place": "Hormuz",
    "lat": 26.5,
    "lon": 56.5,
@@ -173,6 +178,7 @@
   {
    "id": "nhg-breach",
    "tag": "Singapore",
+   "art": "data",
    "title": "NHG Health breach: data on 1.1 million people was accessed",
    "short": "Names, NRIC numbers, contact details and chronic disease codes were accessed through a survey app linked to a customer system. Medical record systems were not involved. The access took place in August and September but was only found on 22 December.",
    "long": [
@@ -202,6 +208,7 @@
   {
    "id": "markets",
    "tag": "Tech and money",
+   "art": "markets",
    "title": "Chip shares drag Asia lower after Wall Street's holiday rally",
    "short": "US stocks closed higher before Christmas, with the S&P 500 at 7,430.92. Asia opened the week weaker as the China chip law weighed on technology shares, and US futures slipped too.",
    "long": [
@@ -239,6 +246,7 @@
   {
    "id": "israel-lebanon",
    "tag": "World",
+   "art": "hillcity",
    "place": "Beirut",
    "lat": 33.9,
    "lon": 35.5,
@@ -276,6 +284,7 @@
   {
    "id": "ukraine",
    "tag": "World",
+   "art": "winter",
    "place": "Kyiv",
    "lat": 50.4,
    "lon": 30.5,
@@ -309,6 +318,7 @@
   {
    "id": "hasina",
    "tag": "World",
+   "art": "border",
    "place": "Bangladesh",
    "lat": 23,
    "lon": 88.9,
@@ -338,6 +348,7 @@
   {
    "id": "serbia",
    "tag": "World",
+   "art": "ballot",
    "place": "Belgrade",
    "lat": 44.8,
    "lon": 20.5,

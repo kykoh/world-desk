@@ -4,6 +4,7 @@ A static news site: every story has a short and a full version, plus an AI analy
 
 - `index.html`: the page
 - `news.json`: the day's stories
+- `art/`: original illustrations. Each story in `news.json` picks one with its `art` field
 - `map.svg`: the world map (land outlines from Natural Earth via world-atlas)
 
 ## Ask chat
