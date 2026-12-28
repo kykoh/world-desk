@@ -9,8 +9,10 @@ A static news site: every story has a short and a full version, plus an AI analy
 ## Ask chat
 
 - Opened as a Claude artifact, the chat uses the viewer's Claude account.
-- Anywhere else (GitHub Pages, localhost), each reader adds their own Claude API key in the chat panel. The key stays in that reader's browser and is sent only to `api.anthropic.com`. Never commit a key to this repo.
-- The model is set by `MODEL` in `index.html`.
+- Anywhere else (GitHub Pages, localhost), it uses Google's Gemini API on the free tier. Each reader pastes their own key from Google AI Studio. The key stays in that reader's browser and is sent only to Google. Never commit a key to this repo.
+- The model is set by `MODEL` in `index.html`. The free tier has no web search, so answers rely on the day's stories and the model's own knowledge.
+
+`news.json` is refreshed every morning by a scheduled task.
 
 Run it locally with `python3 -m http.server`, then open http://localhost:8000.
 
