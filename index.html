@@ -67,12 +67,16 @@ footer .w{padding-bottom:88px}
 #q{font:16px/1.4 Inter,system-ui,sans-serif;color:inherit;background:var(--bg);border:1px solid var(--mute);border-radius:6px;padding:10px;resize:none;height:66px}
 #go{border:0;border-radius:6px;background:var(--ink);color:var(--bg);font-weight:600;padding:0 16px}
 #about{grid-column:1/-1;font-size:14px;display:flex;align-items:center;gap:8px}#about span{flex:1}#about button{border:0;background:none;text-decoration:underline;min-height:44px;font-size:14px}
+#key{border-top:1px solid var(--line);padding:14px 16px;display:grid;gap:10px;font-size:15px}#key p{margin:0}#key label{display:flex;align-items:center;gap:8px}
+#k{font:16px Inter,system-ui,sans-serif;min-height:46px;padding:0 10px;color:inherit;background:var(--bg);border:1px solid var(--mute);border-radius:6px}#keep{width:20px;height:20px;accent-color:var(--red)}
+#key button{border:0;border-radius:6px;background:var(--ink);color:var(--bg);font-weight:600;min-height:46px}
 #webl{grid-column:1/-1;font-size:14px;display:flex;align-items:center;gap:8px;min-height:32px}#web{width:20px;height:20px;accent-color:var(--red)}
 </style>
 <button id="fab" hidden>Ask</button>
-<dialog id="chat" aria-label="Ask Claude"><div id="ch"><h2>Ask</h2><button id="clr">Clear</button><button id="cls">Close</button></div>
+<dialog id="chat" aria-label="Ask Claude"><div id="ch"><h2>Ask</h2><button id="forget" hidden>Forget key</button><button id="clr">Clear</button><button id="cls">Close</button></div>
 <div id="log" aria-live="polite"></div>
-<form id="f"><div id="about" hidden><span></span><button type="button">Remove</button></div><textarea id="q" aria-label="Your question" placeholder="Ask about the news or anything else"></textarea><button id="go">Send</button><label id="webl" hidden><input type="checkbox" id="web" checked>Search the web when needed</label></form></dialog>
+<form id="f"><div id="about" hidden><span></span><button type="button">Remove</button></div><textarea id="q" aria-label="Your question" placeholder="Ask about the news or anything else"></textarea><button id="go">Send</button><label id="webl" hidden><input type="checkbox" id="web" checked>Search the web when needed</label></form>
+<form id="key" hidden><p>To chat here, add your own Claude API key from <a href="https://platform.claude.com/settings/keys" target="_blank" rel="noopener">platform.claude.com</a>. Usage is billed to that key. It goes only to Anthropic and is never saved in this site's code.</p><input type="password" id="k" autocomplete="off" spellcheck="false" aria-label="Claude API key" placeholder="sk-ant-…"><label><input type="checkbox" id="keep">Remember on this device (only if nobody else uses it)</label><button>Start chatting</button></form></dialog>
 <script>{
 const $=i=>document.getElementById(i),E=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';'),U=u=>/^https:\/\//.test(u)?E(u):'#';
 let mode='short',D;try{mode=localStorage.getItem('desk-mode')==='long'?'long':'short'}catch{}
@@ -90,6 +94,30 @@ $('list').onclick=e=>{const a=e.target.closest('article'),b=e.target.closest('bu
  if(b.className==='ask'){openChat(s0(a.id));return}
  if(b.className==='more'){paint(a,a.dataset.k==='long'?'short':'long');if(a.getBoundingClientRect().top<0)a.scrollIntoView();return}
  const s=D.stories.find(x=>x.id===a.id);b.parentNode.querySelectorAll('button').forEach(x=>x.setAttribute('aria-selected',x===b));a.querySelector('aside p').textContent=s[b.dataset.v]};
+// Outside Claude (GitHub Pages, localhost) the chat calls the Claude API with the reader's own key.
+const MODEL='claude-sonnet-5-6',API='https://api.anthropic.com/v1/messages';
+const getKey=()=>{try{return sessionStorage.getItem('desk-key')||localStorage.getItem('desk-key')||''}catch{return''}};
+const dropKey=()=>{key='';try{sessionStorage.removeItem('desk-key');localStorage.removeItem('desk-key')}catch{}gate()};
+let key='',own=false;
+const gate=()=>{const need=own&&!key;$('key').hidden=!need;$('f').hidden=need;$('forget').hidden=!own||!key};
+const direct=async(messages,o)=>{
+ const body={model:MODEL,max_tokens:4096,stream:true,messages};if(o.webSearch)body.tools=[{type:'web_search_20250305',name:'web_search',max_uses:3}];
+ const r=await fetch(API,{method:'POST',signal:o.signal,headers:{'content-type':'application/json','x-api-key':key,'anthropic-version':'2023-06-01','anthropic-dangerous-direct-browser-access':'true'},body:JSON.stringify(body)});
+ if(!r.ok){let m='';try{m=(await r.json()).error.message}catch{}throw{code:r.status===401?'bad_key':r.status===429?'rate_limited':'api',message:m}}
+ const rd=r.body.getReader(),td=new TextDecoder(),src=new Map();let buf='',text='',stop='',gap=false;
+ for(;;){const{done,value}=await rd.read();if(done)break;buf+=td.decode(value,{stream:true});const L=buf.split('\n');buf=L.pop();
+  for(const l of L){if(!l.startsWith('data:'))continue;const e=JSON.parse(l.slice(5)),b=e.content_block,d=e.delta;
+   if(e.type==='error')throw{code:'api',message:e.error?.message};
+   if(e.type==='content_block_start'&&b.type==='server_tool_use')gap=!!text;
+   if(d?.type==='text_delta'){if(gap){text=text.trimEnd()+'\n\n';gap=false}text+=d.text;o.onText({text,delta:d.text})}
+   if(d?.type==='citations_delta'&&d.citation?.url)src.set(d.citation.url,d.citation.title);
+   if(e.type==='message_delta'&&d?.stop_reason)stop=d.stop_reason}}
+ if(!stop)throw{code:'api',message:'The connection dropped.'};
+ if(!text)throw{code:'api',message:'No answer came back.'};
+ return{text,truncated:stop!=='end_turn',sources:[...src].map(([url,title])=>({url,title}))}};
+direct.limits=async()=>({webSearch:true});
+$('key').onsubmit=e=>{e.preventDefault();const v=$('k').value.trim();if(!v)return;key=v;$('k').value='';try{($('keep').checked?localStorage:sessionStorage).setItem('desk-key',v)}catch{}gate();$('q').focus()};
+$('forget').onclick=()=>dropKey();
 // Chat
 let sample=null,search=false,msgs=[],about='',ctl=null;
 const save=()=>{try{sessionStorage.setItem('desk-chat',JSON.stringify({msgs,about,q:$('q').value}))}catch{}};
@@ -113,14 +141,14 @@ const send=async t=>{t=t.trim();if(!t||ctl||!sample)return;
   if(search&&$('web').checked)o.webSearch=true;
   const a=await sample(h,o);if(ctl!==me)return;p.textContent=a.text+(a.truncated?'\n\n(The answer was cut off. Ask me to continue.)':'');msgs.push({role:'assistant',content:a.text,sources:a.sources||[]});links(a.sources)
  }catch(e){if(ctl!==me)return;if(got){p.textContent=got;msgs.push({role:'assistant',content:got});add('n','Stopped before the answer was finished.')}
-  else{msgs.pop();p.className='n';p.textContent=me.signal.aborted?'Stopped.':e?.code==='not_granted'?'Claude needs your permission to answer here. Send again and choose Allow.':e?.code==='rate_limited'?'You have reached a usage limit. Try again in a little while.':'That did not go through. Try sending it again.';if(!$('q').value)$('q').value=t}}
+  else{msgs.pop();p.className='n';p.textContent=me.signal.aborted?'Stopped.':e?.code==='not_granted'?'Claude needs your permission to answer here. Send again and choose Allow.':e?.code==='bad_key'?'That API key was not accepted. Check it and add it again.':e?.code==='api'&&e.message?'Claude could not answer: '+e.message:e?.code==='rate_limited'?'You have reached a usage limit. Try again in a little while.':'That did not go through. Try sending it again.';if(!$('q').value)$('q').value=t;if(e?.code==='bad_key')dropKey()}}
  finally{if(ctl===me){ctl=null;$('go').textContent='Send';save()}}};
 $('f').onsubmit=e=>{e.preventDefault();ctl?ctl.abort():send($('q').value)};
 $('q').oninput=save;$('q').onkeydown=e=>{if(e.key==='Enter'&&!e.shiftKey&&!e.isComposing&&matchMedia('(pointer:fine)').matches){e.preventDefault();if(!ctl)send($('q').value)}};
 $('about').lastChild.onclick=()=>{about='';save();draw0()};
 $('fab').onclick=()=>openChat();$('cls').onclick=()=>$('chat').close();
 $('clr').onclick=()=>{const c=ctl;ctl=null;c?.abort();$('go').textContent='Send';msgs=[];about='';save();draw()};
-(async()=>{sample=await window.claude?.use?.('sample');if(!sample)return;showAsk();try{search=!!(await sample.limits()).webSearch;$('webl').hidden=!search}catch{}})();
+(async()=>{if(window.claude?.use)sample=await window.claude.use('sample');else{own=true;key=getKey();sample=direct}if(!sample)return;gate();showAsk();try{search=!!(await sample.limits()).webSearch;$('webl').hidden=!search}catch{}})();
 fetch('news.json').then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{D=d;$('when').textContent=d.updated;
  $('map').insertAdjacentHTML('beforeend',d.stories.filter(s=>s.place).map(s=>`<a href="#${E(s.id)}" class="${E(s.side)}" aria-label="${E(s.place+': '+s.title)}" style="left:${(+s.lon+130)/3.1}%;top:${(T-m(+s.lat))/(T-B)*100}%"><span>${E(s.place)}</span></a>`).join(''));
  $('list').innerHTML=d.stories.map(s=>`<article id="${E(s.id)}" data-t="${E(s.tag)}"><div><p class="tag">${E(s.tag)}</p><h2>${E(s.title)}</h2><div class="txt body"></div><button class="more"></button><button class="ask" hidden>Ask about this story</button><p class="src">Sources: ${s.src.map(x=>`<a href="${U(x[1])}" target="_blank" rel="noopener">${E(x[0])}</a>`).join(', ')}</p></div><aside><b>AI analysis: what it means for</b><div class="tabs" role="tablist">${[['you','You'],['sg','Singapore'],['world','The world']].map((x,i)=>`<button role="tab" data-v="${x[0]}" aria-selected="${!i}">${x[1]}</button>`).join('')}</div><p role="tabpanel">${E(s.you)}</p></aside></article>`).join('');
