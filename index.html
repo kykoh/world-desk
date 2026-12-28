@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>World desk</title>
+<meta name="claude:search" content="A personal daily news site covering top world, Singapore, technology and market stories. Switch every article between a short summary and a full version, and read an AI analysis of what each story means for the world, for Singapore and for the reader. Opens on a blue world map with red pins. Also a news digest, briefing or newspaper.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#10191e);--ink:light-dark(#121212,#eef2f4);--mute:light-dark(#4d5a61,#a9b8c0);--line:light-dark(#cfd9de,#2b3a42);--panel:light-dark(#e3ecf0,#1a272e);--sea:light-dark(#235a75,#17384a);--red:light-dark(#cf0f09,#ff6b62)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:"Source Serif 4",Georgia,serif;font-weight:600;line-height:1.12;margin:0;text-wrap:balance}
+.w{max-width:1120px;margin:auto;padding:0 16px}button{font:inherit;color:inherit;cursor:pointer}a{color:inherit}
+:focus-visible{outline:3px solid var(--red);outline-offset:2px}[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>
+header{background:var(--sea);color:#fff}header .w{padding-block:22px 16px}
+h1{font-size:clamp(34px,6vw,52px)}header p{margin:6px 0 0;font-size:15px}
+#map{position:relative;margin-top:14px;aspect-ratio:1000/466}#map img{width:100%;height:100%;display:block}
+#map a{position:absolute;width:12px;height:12px;margin:-6px;border-radius:50%;background:#e3120b;border:2px solid #fff;text-decoration:none}
+#map a::after{content:"";position:absolute;inset:-9px}
+#map span{position:absolute;font-size:13px;line-height:1;font-weight:600;color:#fff;white-space:nowrap;top:-2px;left:13px}
+#map .left span{left:auto;right:13px}#map .below span{top:14px;left:50%;transform:translateX(-50%)}
+#map .above span{top:-19px;left:50%;transform:translateX(-50%)}
+@media(min-width:860px){header .w{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.6fr);gap:0 32px;align-content:start}#map{grid-area:1/2/3/3;margin:0}h1{align-self:end}#when{align-self:start}}
+</style>
+<header><div class="w"><h1>World desk</h1><p id="when">Loading today's stories…</p><div id="map"><img src="map.svg" alt="World map with today's story locations"></div></div></header>
+<style>
+#bar{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+#bar .w{display:flex;gap:10px 20px;align-items:center;justify-content:space-between;padding-block:8px}
+.seg{display:inline-flex;border:1.5px solid var(--ink);border-radius:6px;overflow:hidden;flex:none}
+.seg button{border:0;background:none;min-height:44px;padding:0 15px;font-size:15px;font-weight:600}
+.seg [aria-pressed=true]{background:var(--ink);color:var(--bg)}
+select{font:500 16px Inter,system-ui,sans-serif;min-height:44px;color:inherit;background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:0 10px}
+</style>
+<div id="bar"><div class="w"><div class="seg" id="mode" role="group" aria-label="Article length"><button data-m="short">Short</button><button data-m="long">Full</button></div>
+<select id="topic" aria-label="Topic"><option>All stories</option><option>World</option><option>Singapore</option><option>Tech and money</option></select></div></div>
+<style>
+article{padding:32px 0;border-bottom:1px solid var(--line);display:grid;gap:18px 40px}
+@media(min-width:860px){article{grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);align-items:start}}
+article h2{font-size:clamp(25px,3.4vw,34px)}.tag{color:var(--red);font-weight:600;font-size:14px;margin:0 0 6px}
+.txt p{margin:12px 0 0;max-width:66ch}.more{border:0;background:none;padding:0;min-height:44px;font-weight:600;font-size:15px;text-decoration:underline;text-underline-offset:4px;margin-top:4px}
+.src{font-size:14px;color:var(--mute);margin:4px 0 0}.src a{display:inline-block;padding:3px 0}
+aside{background:var(--panel);padding:16px;border-radius:6px}aside b{font-size:15px}
+.tabs{display:flex;border-bottom:1px solid var(--line);margin-top:4px}
+.tabs button{border:0;border-bottom:3px solid transparent;background:none;min-height:44px;padding:0 12px 0 0;margin-right:10px;font-size:15px;font-weight:500;color:var(--mute)}
+.tabs [aria-selected=true]{color:var(--ink);font-weight:600;border-color:var(--red)}aside p{margin:12px 0 0;font-size:16px}
+#also{padding:32px 0}#also h2{font-size:27px}#also ul{list-style:none;padding:0;margin:10px 0 0}#also li{padding:12px 0;border-top:1px solid var(--line)}
+footer{background:var(--panel);font-size:14px}footer .w{padding-block:20px}footer p{margin:0;max-width:75ch}
+</style>
+<main class="w"><div id="list"></div><section id="also" hidden><h2>Also today</h2><ul id="mo"></ul></section></main>
+<footer><div class="w"><p>Articles and analysis are written by Claude, an AI, from the reports linked under each story. Early reports can change, and the analysis is interpretation, not financial or legal advice.</p></div></footer>
+<script>{
+const $=i=>document.getElementById(i),E=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';'),U=u=>/^https:\/\//.test(u)?E(u):'#';
+let mode='short',D;try{mode=localStorage.getItem('desk-mode')==='long'?'long':'short'}catch{}
+const m=l=>1.25*Math.log(Math.tan(Math.PI/4+.4*l*Math.PI/180))*180/Math.PI,T=m(74),B=m(-48);
+const text=(s,k)=>(k==='long'?s.long:[s.short]).map(p=>`<p>${E(p)}</p>`).join('');
+const paint=(a,k)=>{const s=D.stories.find(x=>x.id===a.id);a.dataset.k=k;a.querySelector('.body').innerHTML=text(s,k);a.querySelector('.more').textContent=k==='long'?'Show the short version':'Read the full version'};
+const setMode=k=>{mode=k;try{localStorage.setItem('desk-mode',k)}catch{}for(const b of $('mode').children)b.setAttribute('aria-pressed',b.dataset.m===k);document.querySelectorAll('article').forEach(a=>paint(a,k))};
+const filter=()=>{const v=$('topic').value;document.querySelectorAll('article').forEach(a=>a.hidden=v!=='All stories'&&a.dataset.t!==v)};
+$('mode').onclick=e=>{const k=e.target.dataset.m;if(!k)return;
+ const a=[...document.querySelectorAll('article:not([hidden])')].find(x=>x.getBoundingClientRect().bottom>90),y=a?.getBoundingClientRect().top;setMode(k);if(a&&y<90)a.scrollIntoView()};
+$('topic').onchange=()=>{filter();if($('bar').getBoundingClientRect().top<=0)$('list').scrollIntoView()};
+$('map').onclick=e=>{if(e.target.closest('a')){$('topic').value='All stories';filter()}};
+$('list').onclick=e=>{const a=e.target.closest('article'),b=e.target.closest('button');if(!b)return;
+ if(b.className==='more'){paint(a,a.dataset.k==='long'?'short':'long');if(a.getBoundingClientRect().top<0)a.scrollIntoView();return}
+ const s=D.stories.find(x=>x.id===a.id);b.parentNode.querySelectorAll('button').forEach(x=>x.setAttribute('aria-selected',x===b));a.querySelector('aside p').textContent=s[b.dataset.v]};
+fetch('news.json').then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{D=d;$('when').textContent=d.updated;
+ $('map').insertAdjacentHTML('beforeend',d.stories.filter(s=>s.place).map(s=>`<a href="#${E(s.id)}" class="${E(s.side)}" aria-label="${E(s.place+': '+s.title)}" style="left:${(+s.lon+130)/3.1}%;top:${(T-m(+s.lat))/(T-B)*100}%"><span>${E(s.place)}</span></a>`).join(''));
+ $('list').innerHTML=d.stories.map(s=>`<article id="${E(s.id)}" data-t="${E(s.tag)}"><div><p class="tag">${E(s.tag)}</p><h2>${E(s.title)}</h2><div class="txt body"></div><button class="more"></button><p class="src">Sources: ${s.src.map(x=>`<a href="${U(x[1])}" target="_blank" rel="noopener">${E(x[0])}</a>`).join(', ')}</p></div><aside><b>AI analysis: what it means for</b><div class="tabs" role="tablist">${[['you','You'],['sg','Singapore'],['world','The world']].map((x,i)=>`<button role="tab" data-v="${x[0]}" aria-selected="${!i}">${x[1]}</button>`).join('')}</div><p role="tabpanel">${E(s.you)}</p></aside></article>`).join('');
+ $('mo').innerHTML=d.more.map(x=>`<li>${E(x[0])} <a class="src" href="${U(x[2])}" target="_blank" rel="noopener">${E(x[1])}</a></li>`).join('');$('also').hidden=false;setMode(mode);
+ if(location.hash)document.getElementById(location.hash.slice(1))?.scrollIntoView()}).catch(()=>{$('when').textContent="Today's stories could not load. Refresh the page to try again."});
+}</script></body></html>
