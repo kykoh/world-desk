@@ -1,409 +1,404 @@
 {
- "updated": "Monday 28 December 2026, evening in Singapore",
+ "updated": "Tuesday 29 December 2026, morning in Singapore",
  "stories": [
   {
-   "id": "cuba-strike",
+   "id": "cuba-phase-one",
    "tag": "World",
-   "art": "harbour",
+   "art": "radar",
    "place": "Havana",
    "lat": 23.1,
    "lon": -82.4,
    "side": "right",
-   "title": "US strikes Havana shipyard, saying Cuba was building attack drones there",
-   "short": "President Trump says US forces destroyed a military facility and naval shipyard in the Port of Havana overnight. He says it was used to build and test attack drones. Hours earlier, Cuba's foreign minister had accused Washington of cynically painting the island as a threat.",
+   "title": "Trump calls Havana strike 'Phase 1' as Cuba moves to cut ties",
+   "short": "President Trump says the attack on Havana's port was only a first step, though he has linked any harsher action to Cuban retaliation. Cuba's president denies having weapons meant for the US, and NBC reports that Havana is ending diplomatic relations. The House is due to take up a measure to block further hostilities.",
    "long": [
-    "The United States has carried out a military strike on Cuba's capital. President Donald Trump announced it on Truth Social on Monday, describing a single precision operation against the country's drone and missile programme.",
-    "According to Trump, the target was a military site and naval shipyard inside the Port of Havana, where he says air and sea drones capable of reaching the US were being assembled and tested. He called the mission a complete success and warned that any offensive move by Cuba would bring a harsher response. Those claims come from the US side only. The reports used here did not include independent confirmation of the damage or a casualty count.",
-    "The strike did not come out of nowhere. Washington had spent months tightening pressure on Havana through sanctions and measures against its oil supply, and US forces had been gathering in the region. Shortly before the attack, Cuba's foreign minister rejected the idea that the island posed a military danger.",
-    "The politics are unsettled at home and abroad. Lawmakers from both US parties had publicly warned against attacking Cuba, and Caribbean governments had offered to mediate only a day earlier. The open question is whether this stays a one-off or becomes the start of a longer campaign."
+    "A day after US jets hit a military site and shipyard in the Port of Havana, the question has moved from what was struck to what comes next. At a news conference, President Donald Trump described the raid as Phase 1 and said it was not the end. He also warned of a much stronger attack if Cuba hits back. A US official told NBC News that no more strikes were planned.",
+    "President Miguel Díaz-Canel rejected the American case for the attack. He said Cuba holds no offensive weapons aimed at US territory, that it will try to avoid escalation, and that its forces are ready to defend the country. According to NBC, Foreign Minister Bruno Rodríguez declared an end to diplomatic relations and said US diplomats would be given a deadline to leave. NBC's Miami station reported one person hurt.",
+    "Washington is divided. Trump says Cuba had begun developing and testing drones and torpedoes. Senator Mark Warner says he has seen no intelligence pointing to an imminent threat. Incoming House Speaker Hakeem Jeffries says the chamber will move a war powers resolution next week, and intelligence chiefs are due before a closed Senate hearing on 5 January.",
+    "Allies are uneasy too. NBC reports that France and Germany have suggested the attack broke international law, while Britain expressed concern and urged both sides to avoid escalation."
    ],
-   "world": "A US strike on a neighbour raises the risk of a wider Caribbean conflict, refugee flows and a sharper split at the UN. It also stretches US attention at a time when Iran, Ukraine and Taiwan are all live issues.",
-   "sg": "Direct trade exposure to Cuba is tiny. The larger concern is principle: as a small state, Singapore has long argued that force against sovereign countries must follow international law, so watch for a foreign ministry statement.",
-   "you": "Little changes day to day. The route to most people here is market mood, not Cuba itself. For engineers, it is another sign of how much attention unmanned and counter-drone systems are getting.",
+   "world": "The next few days depend on whether Cuba retaliates and whether Congress limits the president. A break in diplomatic ties would remove a channel for calming things down just when it is most needed.",
+   "sg": "Trade with Cuba is tiny, so the direct effect is small. The legal question matters more to a small state that relies on rules about the use of force, and European doubts about the strike's legality will add to that debate.",
+   "you": "Expect plenty of claims about Cuba's drones that cannot yet be checked, so look for who is making each one. Anyone flying through Florida or the Caribbean should check with the airline, as reports mention airspace restrictions around Cuba.",
    "src": [
-    [
-     "CNBC",
-     "https://www.cnbc.com/2026/12/28/cuba-precision-strike-trump-missile.html"
-    ],
-    [
-     "NPR",
-     "https://www.npr.org/2026/12/28/nx-s1-6093249/trump-cuba-us-strike"
-    ],
-    [
-     "Yahoo News",
-     "https://www.yahoo.com/news/politics/article/lawmakers-from-both-parties-warn-trump-against-attacking-cuba-as-us-military-aircraft-mass-in-florida-183824576.html"
-    ]
-   ]
-  },
-  {
-   "id": "chip-bill",
-   "tag": "Tech and money",
-   "art": "chip",
-   "place": "Washington",
-   "lat": 38.9,
-   "lon": -77,
-   "side": "above",
-   "title": "Tougher US chip curbs on China become law on 1 January, without Trump's signature",
-   "short": "Trump says he will not sign the export control bill but will not block it either. It makes companies track advanced chips and tightens limits on chipmaking tools sold to China, including by US allies. Beijing has promised countermeasures.",
-   "long": [
-    "A sweeping US law on chip exports is about to take effect without the president's name on it. Trump said on Sunday that he would let the Export Controls Modernization Act pass into law unsigned, three days after telling reporters he would sign it. He argues it is unnecessary and will hurt relations with Beijing.",
-    "Congress passed the bill last week without opposition. Unless something changes, it becomes law on 1 January.",
-    "Three parts matter most. Companies will have to track advanced chips so they cannot be quietly rerouted. Congress gains more say over which chips can be exported. And the limits on chipmaking equipment reach further, covering tools sold to China by allied countries. That puts the Netherlands and Japan, home to major toolmakers, in the frame.",
-    "The industry is uneasy. Dutch equipment maker ASML warned that the rules could deepen chip shortages and push China to build its own alternatives faster. China has promised what it calls resolute countermeasures, without giving details. Chip shares sold off in Asia on Monday, with South Korea's KOSPI down about 2%."
-   ],
-   "world": "The split between US and Chinese technology supply chains gets harder to reverse. Expect more Chinese spending on home-grown tools, possible retaliation, and pressure on Dutch and Japanese firms to pick a side.",
-   "sg": "Singapore hosts chip factories, equipment makers and distributors that serve both sides. Tracking rules mean more compliance work here, and any Chinese retaliation would land on a sector that matters a great deal to local jobs and exports.",
-   "you": "If you study or work in engineering here, chip equipment and manufacturing are big employers, so shifts in China demand can affect hiring and projects. If you own broad US funds or tech shares, chip policy is one of the larger risks inside them. This is context, not financial advice.",
-   "src": [
-    [
-     "Reuters via The Spokesman-Review",
-     "https://www.spokesman.com/stories/2026/dec/27/trump-will-not-sign-china-ai-chip-bill-but-will-le/"
-    ],
-    [
-     "StockAnalysis",
-     "https://stockanalysis.com/news/trump-lets-chip-export-bill-become-law/"
-    ],
-    [
-     "CNBC on ASML",
-     "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html"
-    ],
-    [
-     "XTB",
-     "https://www.xtb.com/int/market-analysis/news-and-research/morning-wrap-28-12-2026"
-    ]
-   ]
-  },
-  {
-   "id": "megaspeed",
-   "tag": "Singapore",
-   "art": "servers",
-   "place": "Singapore",
-   "lat": 1.35,
-   "lon": 103.8,
-   "side": "right",
-   "title": "Singapore charges Megaspeed over 576 servers holding Nvidia chips",
-   "short": "The cloud firm faces two charges under laws on criminal proceeds, linked to servers worth about US$162 million. Five people and seven companies have now been charged in the wider case. Megaspeed denies wrongdoing.",
-   "long": [
-    "Megaspeed International, a Singapore cloud computing company that was once a major Nvidia customer, was charged in the State Courts on Monday.",
-    "Police allege it conspired with another local company, Aperia International, to transfer 576 servers illegally to a third, Superphi. The servers contained Nvidia chips and were valued at roughly US$161.8 million. Most of the total relates to 512 Dell machines carrying H800 chips.",
-    "One detail is easy to miss. The case has been discussed worldwide as chip smuggling to China, but the Singapore charges are about criminal proceeds and alleged fraud, not breaches of US export rules. Those are American laws that Singapore's courts do not enforce directly.",
-    "Five individuals and seven companies have been charged so far. Megaspeed has denied wrongdoing and its lawyer declined to comment on Monday. The case returns to court on 22 February. In Washington, the affair has already brought awkward questions for Nvidia chief executive Jensen Huang."
-   ],
-   "world": "The case shows how hard it is to control where advanced chips end up once they are sold. It also strengthens the argument in Washington for the tracking rules in the new export law.",
-   "sg": "Singapore's reputation as a clean, neutral trading hub is what is being tested. Prosecuting openly helps protect it, but banks, data centres and hardware resellers here should expect closer checks on who the final customer is.",
-   "you": "Anyone heading into tech or chips in Singapore can expect export compliance and customer checks to come up more often. For investors, the thing to follow is whether scrutiny of Nvidia in Washington grows. No outcome is settled, and these remain allegations.",
-   "src": [
-    [
-     "Reuters via Investing.com",
-     "https://www.investing.com/news/stock-market-news/singapore-prosecutors-charge-megaspeed-in-case-linked-to-nvidia-chips-5104264"
-    ],
     [
      "NBC News",
-     "https://www.nbcnews.com/world/asia/singapore-formally-charges-megaspeed-conspiring-transfer-nvidia-chips-rcna616693"
+     "https://www.nbcnews.com/world/cuba/live-blog/live-updates-us-launches-precision-strike-cuba-trump-rcna616709"
     ],
     [
-     "Al Jazeera",
-     "https://www.aljazeera.com/economy/2026/12/28/singapore-charges-megaspeed-with-illegally-transferring-nvidia-chips"
+     "NBC Miami",
+     "https://www.nbcmiami.com/news/national-international/live-updates-us-launches-strike-against-cuba/3904700/"
     ],
     [
-     "AP via US News",
-     "https://www.usnews.com/news/business/articles/2026-12-28/singapore-charges-megaspeed-over-alleged-illegal-transfers-of-nvidia-ai-chips"
+     "NBC News on Europe's reaction",
+     "https://www.nbcnews.com/world/cuba/live-blog/live-updates-us-launches-precision-strike-cuba-trump-rcna616709/rcrd125798"
+    ],
+    [
+     "The Standard",
+     "https://www.thestandard.com.hk/news/article/352555/Morning-Recap-December-29-2026"
     ]
    ]
   },
   {
-   "id": "power-banks",
-   "tag": "Singapore",
-   "art": "plane",
-   "title": "SIA and Scoot ban power banks above 100Wh from 1 January",
-   "short": "The old exception for 100Wh to 160Wh units with airline approval is gone. You can bring two power banks of up to 100Wh each, in cabin baggage only, and you cannot use or charge them on board.",
-   "long": [
-    "Singapore Airlines and Scoot will stop accepting power banks rated above 100 watt-hours from 1 January 2027. The change follows new industry guidance from the International Air Transport Association.",
-    "Until now, units between 100Wh and 160Wh could fly if the airline approved them. That route has closed.",
-    "Smaller power banks are still allowed without approval, but only two per passenger. They must travel in the cabin, never in checked bags, and should sit in the seat pocket or under the seat in front instead of the overhead compartment. Using one to charge a device, or charging it from the seat's power socket, has been banned on both airlines since April 2025.",
-    "Power banks usually show capacity in mAh, so here is the conversion: mAh × 3.7 ÷ 1,000. A 10,000mAh unit is about 37Wh and a 20,000mAh unit about 74Wh, so both pass. A 30,000mAh unit is about 111Wh and does not."
-   ],
-   "world": "Airlines are converging on stricter lithium battery rules because a battery fire in a cabin is hard to control. Expect similar limits on other carriers.",
-   "sg": "The rule covers the two airlines most people here fly. The two-unit limit already applied to departures from Singapore under aviation authority rules from April 2026.",
-   "you": "Before any SIA or Scoot flight from 1 January, check the Wh figure printed on your power bank, carry no more than two, and keep them in your cabin bag. On another airline, check its own rules.",
-   "src": [
-    [
-     "Mothership",
-     "https://mothership.sg/2026/12/power-banks-above-100wh-banned-sia-scoot-flights-2027/"
-    ]
-   ]
-  },
-  {
-   "id": "hormuz",
+   "id": "iran-talks",
    "tag": "World",
    "art": "tanker",
    "place": "Hormuz",
    "lat": 26.5,
    "lon": 56.5,
    "side": "below",
-   "title": "More tankers burn near Hormuz as oil holds around US$90",
-   "short": "Iran's army says three more tankers hit sea mines overnight, after reporting four on Sunday. Oil barely moved, because traders are weighing a US offer of direct talks and a forecast supply glut against the danger to shipping.",
+   "title": "Iran turns down US offer of direct talks while the blockade stays",
+   "short": "Tehran says it will not negotiate until sanctions are lifted and the US naval blockade ends. The American offer excluded both. Iran's Revolutionary Guards also reported two more tanker explosions near the Strait of Hormuz.",
    "long": [
-    "Iran's military says three more oil tankers struck mines and caught fire east of the Strait of Hormuz between Sunday night and early Monday. It says the ships had switched off their tracking systems and entered a restricted zone. It did not name them or report casualties.",
-    "The Iranian claims have not been independently confirmed in full. The British maritime agency UKMTO has separately confirmed six attacks on vessels in the area over three days, and a tanker was hit by an unidentified projectile near Oman.",
-    "Normally, news like this would send oil sharply higher. Instead, Brent crude hovered near US$90 a barrel on Monday. One reason is diplomacy: a senior Iranian official told Reuters that US Vice President JD Vance had proposed direct talks, though Tehran has not formally replied and some reports say it is ruling out serious negotiations.",
-    "The other reason is supply. US inventories are rising and analysts expect the world to produce more oil than it needs in 2027. That cushion is holding prices down, but it would not last long if the strait closed completely."
+    "Hopes of a quick opening between Washington and Tehran faded on Monday. Foreign Ministry spokesman Esmaeil Baghaei said Iran would not enter talks unless sanctions were removed, the naval blockade was ended and fighting stopped on all fronts.",
+    "The offer came in a message this month from Vice President JD Vance and Treasury Secretary Scott Bessent. Axios reported that it proposed direct contact within days to avoid escalation. Baghaei said the US wanted to talk but not about the blockade, and he dismissed the approach and its leak as psychological warfare.",
+    "At sea, the danger has not eased. The Revolutionary Guards' navy said two oil tankers exploded north of Khasab in Oman, west of the strait. That is Iran's account, and the reports used here did not include independent confirmation. It follows several days of reported mine strikes and attacks on ships.",
+    "Oil traders stayed fairly calm. Brent crude traded at about US$90 to US$91 a barrel during Asian hours on Monday, held down by rising US stocks of crude and forecasts of a supply surplus in 2027."
    ],
-   "world": "A large share of Gulf oil passes through this strait. A longer disruption would lift fuel, shipping and food costs, hitting poorer importers hardest.",
-   "sg": "Singapore imports nearly all its energy and is a major refining and ship refuelling centre. Sustained high oil prices would feed into electricity tariffs, petrol, airfares and general inflation.",
-   "you": "The likeliest effect is on what you pay: airfares, transport and utilities. An oil shock also tends to push up inflation and interest rate expectations, which usually weigh on highly valued tech shares.",
+   "world": "With each side setting conditions the other rejects, the standoff in the Gulf looks likely to run into the new year. Oil markets are leaning on expected surplus supply, which leaves room for a sharp move if shipping stops altogether.",
+   "sg": "Singapore depends on imported energy and is a major hub for refining and ship refuelling. A long standoff keeps fuel, freight and insurance costs higher, and these reach consumers through electricity bills and airfares.",
+   "you": "Oil near US$90 already feeds into transport and utility costs, so a further jump would be felt quickly. Higher energy prices can also keep interest rates up, which affects loans and share valuations. This is context, not financial advice.",
    "src": [
     [
-     "Anadolu",
-     "https://www.aa.com.tr/en/middle-east/iran-says-3-more-tankers-struck-sea-mines-caught-fire-east-of-strait-of-hormuz/4172841"
+     "Reuters via US News",
+     "https://www.usnews.com/news/top-news/articles/2026-12-28/iran-says-no-talks-with-us-unless-sanctions-lifted-naval-blockade-ended"
     ],
     [
-     "Arab News",
-     "https://www.arabnews.com/energy/brent-futures-edge-lower-as-hopes-of-us-iran-talks-offset-tanker-attacks-3018003"
+     "Jerusalem Post",
+     "https://www.jpost.com/middle-east/iran-news/article-919585"
     ],
     [
-     "Reuters via AOL",
-     "https://www.aol.com/articles/oil-falls-us-push-direct-022222000.html"
+     "EA WorldView",
+     "https://eaworldview.com/2026/12/us-war-on-iran-vance-bessent-seek-talks-with-tehran"
     ],
     [
-     "PBS",
-     "https://www.pbs.org/newshour/world/eisenkot-vows-a-firm-hand-after-violent-anti-government-protests-and-other-middle-east-news"
-    ],
-    [
-     "Investing.com",
-     "https://ph.investing.com/news/commodities-news/oil-slips-below-90-as-iran-rules-out-talks-hormuz-attacks-persist-2768741"
+     "Reuters via Business Recorder",
+     "https://www.brecorder.com/news/40455589/brent-futures-edge-lower-as-hopes-of-us-iran-talks-offset-tanker-attacks"
     ]
    ]
   },
   {
-   "id": "nhg-breach",
+   "id": "maybank-breach",
    "tag": "Singapore",
    "art": "data",
-   "title": "NHG Health breach: data on 1.1 million people was accessed",
-   "short": "Names, NRIC numbers, contact details and chronic disease codes were accessed through a survey app linked to a customer system. Medical record systems were not involved. The access took place in August and September but was only found on 22 December.",
+   "place": "Singapore",
+   "lat": 1.35,
+   "lon": 103.8,
+   "side": "below",
+   "title": "Maybank Singapore attack: 138 customers lost S$227,000, bank will repay",
+   "short": "About 1,160 customers saw unauthorised activity on their accounts. The bank has restricted web banking and temporarily lowered transfer limits. MAS has told all financial institutions here to guard against similar attacks.",
    "long": [
-    "One of Singapore's three public healthcare groups has disclosed that someone gained unauthorised access to personal information on about 1.1 million people.",
-    "NHG Health and Synapxe, the national health technology agency, traced the entry point to an internet-facing feedback survey application. It connected to a cloud system used for administrative contact with patients and residents. That system is separate from the one that stores medical records.",
-    "The information included names, contact details, NRIC numbers, ages and administrative codes for chronic diseases. Reports describe three separate instances of access between August and September. It was discovered during a security check on 22 December and announced two days later.",
-    "Officials say they have found no evidence so far of data being altered or downloaded, and no ransom demand. The affected account has been disabled, the surveys taken offline, and the case referred to the police, the Cyber Security Agency and the privacy regulator."
+    "Maybank Singapore says a cyberattack on its web banking platform led to unauthorised transfers of S$227,000 from the accounts of 138 customers. Around 1,160 customers in total were affected by unauthorised activity. The bank says it has contacted them and will reimburse those who lost money.",
+    "It noticed unusual transactions on 24 December, restricted the Maybank2u SG website the next day and cut transfer limits on 26 December. Individual customers were limited to S$800 per transaction on several online transfer services, with a daily online cap of S$50,000 for individuals and companies.",
+    "The mobile app was still working within those limits, and cards and ATMs were running normally as of Monday. The bank has not said when the website will return, only that it will do so once safe. Some branches are opening for longer.",
+    "The Monetary Authority of Singapore says it is following the bank's investigation and containment work closely. The Cyber Security Agency and the police are also involved. How the attackers got in was not explained in the reports used here."
    ],
-   "world": "Attackers are increasingly going after the ordinary software around hospitals, such as survey tools, instead of heavily guarded records systems. Every health service that relies on outside cloud tools faces the same weakness.",
-   "sg": "The figure is close to one in five people here and recalls the 2018 SingHealth breach, which affected 1.5 million. Expect convincing scam calls that quote real details, and fresh pressure to stop treating NRIC numbers as proof of identity.",
-   "you": "NHG Health runs public hospitals and polyclinics in central and northern Singapore, including Tan Tock Seng and Khoo Teck Puat. Treat any caller who quotes your NRIC as unverified, and never use your NRIC as a password.",
+   "world": "Attacks on banks have been reported in several Asian countries this month. When one bank's website can be used to move customers' money, regulators elsewhere tend to tighten limits and checks as well.",
+   "sg": "The sum is small, but trust in online banking matters a great deal in a financial centre. MAS's alert to the whole industry suggests that customers of other banks may also meet extra checks or lower limits.",
+   "you": "If you bank with Maybank, check recent transactions and call the number on the back of your card if something looks wrong. With any bank, turn on alerts for small transfers, keep your daily limit low and ignore unexpected messages offering refunds.",
    "src": [
     [
-     "Malay Mail",
-     "https://www.malaymail.com/news/singapore/2026/12/24/healthcare-cyber-incident-puts-names-nric-numbers-of-11-million-singapore-residents-at-risk/248385"
+     "The Edge Malaysia",
+     "https://theedgemalaysia.com/node/831087"
     ],
     [
-     "Security Affairs",
-     "https://securityaffairs.com/206378/data-breach/singapore-healthcare-breach-attackers-accessed-data-of-1-1-million-people.html"
+     "Stomp",
+     "https://www.stomp.sg/trending-now/mas-closely-following-maybank-singapore-cyberattack-unauthorised-fund-transfers-227k"
     ],
     [
-     "HOL",
-     "https://hol.org/blog/nhg-health-crm-breach-1-1-million"
+     "New Straits Times",
+     "https://www.nst.com.my/world/region/2026/12/1607523/maybank-singapore-hit-cyber-breach-rm727k-transferred"
+    ],
+    [
+     "Tempo",
+     "https://en.tempo.co/read/2126435/mas-probes-maybank-singapore-cyberattack-affecting-1160-customers"
     ]
    ]
   },
   {
-   "id": "markets",
-   "tag": "Tech and money",
-   "art": "markets",
-   "title": "Chip shares drag Asia lower after Wall Street's holiday rally",
-   "short": "US stocks closed higher before Christmas, with the S&P 500 at 7,430.92. Asia opened the week weaker as the China chip law weighed on technology shares, and US futures slipped too.",
-   "long": [
-    "Two moods met in the markets on Monday. Wall Street ended its shortened Christmas Eve session on a high, with the S&P 500 up 0.71% at 7,430.92 and the Nasdaq up 0.63%. By Monday, Asian investors were selling.",
-    "Technology led the falls. South Korea's KOSPI, heavy with memory chip makers, lost about 2%. Hong Kong's Hang Seng was down more than 1% and Japan's Nikkei slipped 0.4%. Futures pointed to a softer US open, with the Nasdaq down more than the broader market.",
-    "The trigger was the US chip export law. The background is more mixed. The S&P 500 has climbed 3.26% in five sessions but is still about 5% below its October peak, and US government bond yields are around 5%, which makes safer assets more competitive with shares.",
-    "Underneath, demand for AI hardware remains strong. Digitimes reports Taiwan's chip foundries are running above 90% of capacity and forecasts that custom chips designed by companies such as Google and Amazon will outship graphics processors in the cloud for the first time in 2027."
-   ],
-   "world": "Global share gains depend heavily on a small group of AI and chip companies, so one policy decision in Washington can move markets on several continents.",
-   "sg": "The local economy feels chip cycles through manufacturing and exports. High US yields also tend to keep borrowing costs here from falling quickly.",
-   "you": "Broad US index funds hold a lot of big tech, so days like this reach many ordinary investors, not only those who pick chip shares. It is a useful prompt to check how much of what you own depends on one theme. This is context, not financial advice.",
-   "src": [
-    [
-     "XTB",
-     "https://www.xtb.com/int/market-analysis/news-and-research/morning-wrap-28-12-2026"
-    ],
-    [
-     "Rio Times",
-     "https://www.riotimesonline.com/global-economy-briefing-december-28-2026/"
-    ],
-    [
-     "NordFX",
-     "https://nordfx.com/market-news/market-pulse-december-28-2026"
-    ],
-    [
-     "Digitimes on foundries",
-     "https://www.digitimes.com/news/a20261228VL200/2026-tsmc-infrastructure-demand-2027.html"
-    ],
-    [
-     "Digitimes on custom chips",
-     "https://digitimes.com/news/a20261228PD203/google-2027-chips-amazon-hbm.html"
-    ]
-   ]
-  },
-  {
-   "id": "israel-lebanon",
-   "tag": "World",
-   "art": "hillcity",
-   "place": "Beirut",
-   "lat": 33.9,
-   "lon": 35.5,
-   "side": "left",
-   "title": "Israel kills Hezbollah's military chief as its new government faces riots at home",
-   "short": "A strike near Beirut killed Mohammad Ali Sharaf, known as Abu Issa, the first senior Hezbollah figure targeted under Prime Minister Gadi Eisenkot. In Tel Aviv, police arrested about 100 people after a third Saturday of protests.",
-   "long": [
-    "Israel's new government is dealing with trouble on two fronts. On Saturday night it killed Hezbollah's chief of staff, Mohammad Ali Sharaf, in a strike south of Beirut. Lebanon's health ministry counted three dead and two wounded, a woman and a child among them.",
-    "It was the first attack close to the Lebanese capital in months, and more strikes followed in the east of the country on Sunday. Lebanon's president called the killing a dangerous escalation and Iran condemned it. Prime Minister Gadi Eisenkot praised the operation and said Israel would keep acting against its enemies.",
-    "Lebanon was already tense. Hezbollah supporters had been protesting since 1 December against government efforts to disarm the group, and blocked roads to Beirut's airport on Saturday. They paused the protests for the commander's funeral.",
-    "At home, Eisenkot is facing large demonstrations encouraged by former prime minister Benjamin Netanyahu. Saturday's rally in Tel Aviv ended in clashes, with about 100 arrests and more than 70 people taken to hospital, police officers among them. Eisenkot has promised a firm hand."
-   ],
-   "world": "The strike could restart heavier fighting between Israel and Hezbollah and make any US talks with Iran harder. Lebanon's fragile attempt to bring all weapons under state control is also at risk.",
-   "sg": "Singapore keeps ties with Israel and with Arab states, and the conflict is felt strongly by many people here. The practical exposure is through energy prices and flight paths.",
-   "you": "No direct effect for now. Fighting in the region can reroute or lengthen flights between Singapore and Europe, so check for changes if you are flying that way.",
-   "src": [
-    [
-     "PBS",
-     "https://www.pbs.org/newshour/world/eisenkot-vows-a-firm-hand-after-violent-anti-government-protests-and-other-middle-east-news"
-    ],
-    [
-     "ABC Australia",
-     "https://www.abc.net.au/news/2026-12-28/israel-launches-fresh-wave-of-strikes-on-lebanon/107539456"
-    ],
-    [
-     "Al Jazeera",
-     "https://www.aljazeera.com/news/2026/12/27/israel-kills-hezbollah-commander-lebanon-protests-suspended-what-we-know"
-    ],
-    [
-     "France 24",
-     "https://www.france24.com/en/middle-east/20261227-live-hezbollah-confirms-senior-commander-killed-in-israeli-strike-near-beirut"
-    ]
-   ]
-  },
-  {
-   "id": "ukraine",
+   "id": "ukraine-warning",
    "tag": "World",
    "art": "winter",
    "place": "Kyiv",
    "lat": 50.4,
    "lon": 30.5,
-   "side": "right",
-   "title": "Russia rules out a permanent ceasefire in Ukraine but keeps the New Year truce",
-   "short": "Foreign Minister Sergei Lavrov says Kyiv would only use a lasting pause to rebuild its forces. A second 48-hour holiday truce is still set for 31 December and 1 January. Russian strikes killed at least seven people on Sunday.",
+   "side": "above",
+   "title": "Ukraine warns of a large Russian missile attack before the New Year truce",
+   "short": "President Zelensky says intelligence points to a strike that could involve about 70 missiles. Russian attacks killed four people and cut power in Kyiv, officials said on Monday. The next pause in fighting is due to begin on 31 December.",
    "long": [
-    "Hopes that the holiday pauses in Ukraine might grow into something longer have taken a knock. In remarks published on Monday by the state news agency TASS, Russian Foreign Minister Sergei Lavrov said Moscow will not accept a permanent ceasefire. He argued that Ukraine wants one in order to regroup.",
-    "The two sides had agreed to three short truces covering Western Christmas, New Year and Orthodox Christmas. The Kremlin has confirmed that the second, lasting 48 hours, will go ahead on 31 December and 1 January. Kyiv had suggested extending the arrangement beyond 8 January.",
-    "The first truce did not hold cleanly, with both sides reporting clashes. Once it expired, large attacks resumed. Russian strikes on Sunday killed at least seven people, with some later reports putting the toll at nine. Ukraine, meanwhile, says it hit a target in Russia's Bryansk region with a long-range missile.",
-    "The war is approaching its fifth anniversary in February. Short pauses now look like limited humanitarian gestures and not steps towards a settlement."
+    "Ukraine is bracing for a heavy attack in the days before a holiday truce. President Volodymyr Zelensky said on Monday that military intelligence expects Russia to launch around 70 missiles of various types. He called such strikes a mockery of diplomacy. The warning is Ukraine's assessment and cannot be checked independently.",
+    "Officials said Russian bombing had killed four people and caused new blackouts in Kyiv. Just before the Christmas truce, a large missile and drone attack killed 17.",
+    "That first 48-hour pause was disputed from start to finish. Ukraine's military counted 7,383 Russian violations. Russia's defence ministry accused Ukraine of 5,924 and said its own troops had kept to the deal. The Kremlin says the truce did take place despite many minor breaches.",
+    "Two more pauses are planned: 31 December to 2 January, and 6 to 8 January for Orthodox Christmas. US officials describe them as small steps to build confidence. Russia said this week that it will not accept a permanent ceasefire."
    ],
-   "world": "With no lasting ceasefire in view, Europe faces another year of high defence spending, refugee support and energy uncertainty. Short truces still save lives and keep a channel open.",
-   "sg": "Singapore has imposed its own sanctions on Russia since 2022 because the invasion touches a principle it depends on: borders should not be changed by force. Those measures are likely to stay.",
-   "you": "There is little immediate impact. The longer-term effects are on European living and travel costs, and on demand for engineers in defence, drones and autonomous systems.",
+   "world": "Short truces with heavy strikes in between do little to build trust. If a large attack does come this week, the New Year pause could fail before it starts, and European governments would face new calls for air defence supplies.",
+   "sg": "Singapore has kept its own sanctions on Russia because the war challenges the principle that borders must not be changed by force. A longer war also keeps energy and grain markets fragile, which matters to an economy that imports most of what it uses.",
+   "you": "There is little direct effect on daily life here. For anyone interested in engineering, the damage to Ukraine's grid is a hard lesson in why spare capacity, spare parts and decentralised power matter.",
    "src": [
     [
-     "Business Recorder",
-     "https://www.brecorder.com/news/40455604/russia-wont-agree-to-a-permanent-ceasefire-lavrov-tells-tass"
+     "AP via Washington Times",
+     "https://www.washingtontimes.com/news/2026/dec/28/russian-strikes-ukraine-kill-four-bring-new-blackouts-ahead-planned/"
     ],
     [
-     "Reuters via KWSN",
-     "https://kwsn.com/2026/12/27/russia-wont-agree-to-a-permanent-ceasefire-lavrov-tells-tass/"
+     "AP via News4Jax",
+     "https://www.news4jax.com/news/world/2026/12/28/russian-strikes-on-ukraine-kill-4-and-bring-new-blackouts-in-the-capital-kyiv/"
     ],
     [
-     "Pollar",
-     "https://pollar.news/en/event/moscow-rejects-lasting-ukraine-truce"
+     "Euromaidan Press",
+     "https://euromaidanpress.com/2026/12/28/kremlin-claims-christmas-truce-took-place-though-ukraine-counted-7383-russian-violations-in-48-hours-next-pause-starts-30-december/"
+    ],
+    [
+     "Clash Report",
+     "https://clashreport.com/world/articles/ukraine-warns-russia-is-preparing-new-massive-strike-with-about-70-missiles-eu8egffm6lh"
+    ],
+    [
+     "PA/AP via Times and Star",
+     "https://www.timesandstar.co.uk/news/national/26849647.russian-strikes-ukraine-kill-four-bring-blackouts-ahead-planned-truce/"
     ]
    ]
   },
   {
-   "id": "hasina",
+   "id": "sg-factories",
+   "tag": "Singapore",
+   "art": "factory",
+   "title": "Singapore factory output jumps 10.8%, led by chipmaking equipment",
+   "short": "November's growth beat the 10% that economists expected and picked up from 6.2% in October. Precision engineering surged 54.7% and electronics rose 14.4%. Three of the six clusters shrank.",
+   "long": [
+    "Singapore's factories had a strong November. Output was 10.8% higher than a year earlier, Economic Development Board figures showed on Monday. That is up from a revised 6.2% in October and slightly above the 10% forecast in a Bloomberg poll.",
+    "The growth came mostly from one theme. Demand linked to AI pushed production of semiconductor equipment up 69.6%, which lifted the whole precision engineering cluster by 54.7%. Electronics grew 14.4%, and chemicals edged up 0.8%.",
+    "The other half of the picture is weaker. Biomedical manufacturing and the transport-related cluster both fell, and only three of six clusters grew. Without the volatile biomedical sector, output rose 14.3%.",
+    "Compared with October, output was up 1.4% after seasonal adjustment, a slower monthly pace than the 5.5% recorded the month before."
+   ],
+   "world": "Singapore's figures are a useful check on global demand for chipmaking tools, and they suggest AI-related orders were still strong in November. The numbers come from before Washington's new export law, due to take effect on 1 January.",
+   "sg": "Growth that rests on two clusters is powerful but exposed. If export rules or Chinese countermeasures disrupt orders for chip equipment, the effect would show up here quickly.",
+   "you": "For people in engineering, the figures show where activity is strongest: precision engineering, equipment and electronics. One month of data does not guarantee hiring, but it is a better guide to demand than share prices.",
+   "src": [
+    [
+     "AsiaOne",
+     "https://www.asiaone.com/singapore-manufacturing-output-november-2026-edb"
+    ],
+    [
+     "Red Hot Singapore",
+     "https://www.redhot.sg/singapore-factory-output-growth-picks-up-to-10-8-in-november-754559.html"
+    ],
+    [
+     "News Minimalist, citing The Straits Times",
+     "https://www.newsminimalist.com/articles/singapore-factory-output-jumps-108percent-in-november-on-ai-chip-demand-2d00f9c0"
+    ],
+    [
+     "KuCoin News",
+     "https://www.kucoin.com/news/flash/singapore-factory-output-rises-10-8-in-november-driven-by-precision-engineering-and-electronics"
+    ]
+   ]
+  },
+  {
+   "id": "wall-street",
+   "tag": "Tech and money",
+   "art": "markets",
+   "title": "Wall Street slips on Cuba and chip curbs, but recovers most of its early losses",
+   "short": "The S&P 500 closed 0.16% lower at 7,419 and the Nasdaq lost 0.38%. Investors weighed the strike on Cuba and the US chip export law. The 10-year Treasury yield is just above 5%.",
+   "long": [
+    "US shares began the last week of the year with a small loss. The S&P 500 fell 0.16% to 7,419, the Dow Jones Industrial Average 0.11% to 50,482 and the Nasdaq Composite 0.38% to 25,091. An early drop had been larger, but buyers returned during the day.",
+    "Two worries stood out. One was the American attack on Cuba. The other was the export control law that President Trump says he will allow to take effect without signing. It tightens China's access to advanced chips, and several chip shares, including Micron and Qualcomm, traded lower.",
+    "Traders are also thinking about how China might respond. Fears that Beijing could restrict rare earth minerals helped some producers outside China. Energy shares did better than the market, while gold fell about 1% to around US$3,608 an ounce.",
+    "Bonds are the quieter pressure. The 10-year US yield stood at about 5.04%, which gives investors a solid return without owning shares. The S&P 500 remains about 5% below its record high."
+   ],
+   "world": "The mild reaction suggests investors expect the Cuba strike to stay contained. The chip law may matter for longer, because it could reshape who sells to China and invite retaliation.",
+   "sg": "The Straits Times Index was almost flat on Monday, up 0.04%. High US yields influence borrowing costs here, and chip policy affects a large part of local manufacturing.",
+   "you": "If you hold broad US funds, one quiet day in a thin holiday week says very little. The bigger question is how much of a portfolio depends on chip and AI companies. This is context, not financial advice.",
+   "src": [
+    [
+     "Motley Fool",
+     "https://www.fool.com/coverage/stock-market-today/2026/12/28/stock-market-today-dec-28-stocks-slip-as-tensions-with-cuba-and-new-ai-chip-export-curbs-weigh-on-tech/"
+    ],
+    [
+     "TheStreet Pro",
+     "https://pro.thestreet.com/stock-market-today/2026-12-28"
+    ],
+    [
+     "CNBC",
+     "https://www.cnbc.com/2026/12/27/stock-market-today-live-updates.html"
+    ],
+    [
+     "Business Times via Beloud",
+     "https://www.beloud.com/news/154455136"
+    ]
+   ]
+  },
+  {
+   "id": "huawei-ai-chips",
+   "tag": "Tech and money",
+   "art": "chip",
+   "title": "China's AI labs lean harder on Huawei chips as US rules tighten",
+   "short": "Nikkei Asia reports that DeepSeek, Moonshot AI and others are working more closely with Huawei. DeepSeek has said its latest model was trained on both Nvidia and Huawei hardware, a first for the company.",
+   "long": [
+    "As Washington prepares to tighten chip exports, Chinese AI developers are building up an alternative. Nikkei Asia reported on Monday that DeepSeek and its peers are deepening their work with Huawei so they rely less on Nvidia.",
+    "The clearest sign came on 14 December. DeepSeek released an update to its V4.1 Flash model and disclosed that it had been trained on Nvidia processors together with Huawei's Ascend 950DT. It was the first time the company had publicly named Huawei chips in its training.",
+    "That difference matters. Running a finished AI model, known as inference, is easier to move to new hardware. Training one takes thousands of chips working together reliably for long periods. Moonshot AI's Kimi models can now run on Ascend chips, and MiniMax is adapting its M4 model for Huawei and Alibaba hardware.",
+    "It is not a clean break. DeepSeek still used Nvidia chips, and Reuters reported last week that Chinese companies including ByteDance, Alibaba and Tencent had pledged to buy more than two million AI chips from Intel. Those are not firm orders, and the new US law could complicate them."
+   ],
+   "world": "Export limits slow China's access to the best chips but also give its companies a strong reason to build their own. Over time the world could end up with two separate sets of AI hardware and software.",
+   "sg": "Companies here that use both American and Chinese AI tools may have to support two technical systems. Local chip suppliers would also need to watch which customers and products the new rules cover.",
+   "you": "For anyone learning AI engineering, skills that carry across hardware, such as performance tuning and portable code, are likely to gain value. For investors, demand from China is one of the least certain parts of any chip company's outlook. This is context, not financial advice.",
+   "src": [
+    [
+     "Nikkei Asia",
+     "https://asia.nikkei.com/business/technology/artificial-intelligence/china-s-deepseek-moonshot-ai-adopt-huawei-chips-to-cut-nvidia-reliance"
+    ],
+    [
+     "China Daily",
+     "https://www.chinadaily.com.cn/a/202612/15/WS6b21473ae4b03ebf851a26fb.html"
+    ],
+    [
+     "DigestAI",
+     "https://digestai.news/story/deepseek-and-moonshot-ai-increase-use-of-huawei-chips-to-cut-nvidia-re"
+    ],
+    [
+     "TechTarget on Intel",
+     "https://www.techtarget.com/news/intel-reportedly-lands-up-to-22b-in-china-ai-chip-commitments/886619/"
+    ]
+   ]
+  },
+  {
+   "id": "stanchart-outage",
+   "tag": "Singapore",
+   "art": "servers",
+   "title": "Standard Chartered's online banking fails again across Asia",
+   "short": "Customers in Singapore, Hong Kong and Malaysia were locked out on Monday, with Kenya also affected. The bank says the cause was technical, not a cyberattack. It is the second major outage this month.",
+   "long": [
+    "Standard Chartered customers in several markets could not use online or mobile banking on Monday. In Singapore, the first reports appeared after 2pm and rose sharply about an hour later. The bank acknowledged the problem on Facebook just before 5pm.",
+    "The bank said its investigation so far had found no link to cybersecurity. Some services in Hong Kong were restored later in the day. The reports used here did not confirm when everything was back to normal in Singapore.",
+    "The timing made people nervous. Earlier in December the bank shut down digital services in a number of Asian and African markets for about 45 hours after noticing unusual activity. Maybank Singapore disclosed its own cyberattack only a day before this outage.",
+    "The wider region is also on alert. TechCrunch, citing Caixin, says more than 50 payment companies in China were reportedly hit by AI-assisted attacks in Christmas week, and several Indian lenders have disclosed incidents this month."
+   ],
+   "world": "Banks now run on shared digital systems that cross borders, so one fault can hit several countries at once. A run of attacks also makes ordinary failures look suspicious, which puts pressure on banks to explain problems quickly.",
+   "sg": "MAS expects banks here to keep critical services available, and repeated outages have led to regulatory action in the past. Two banks with problems in one week is likely to bring resilience back into focus.",
+   "you": "It helps to have a second way to pay, such as another bank's card or some cash, especially when travelling. If your banking app is down, wait for the bank's own notice and do not follow links in messages that claim to fix it.",
+   "src": [
+    [
+     "AsiaOne",
+     "https://www.asiaone.com/singapore/standard-chartered-singapore-mobile-online-banking-outage"
+    ],
+    [
+     "Bloomberg via Insurance Journal",
+     "https://www.insurancejournal.com/news/international/2026/12/28/897145.htm"
+    ],
+    [
+     "Reuters via WTVB",
+     "https://wtvbam.com/2026/12/28/standard-chartered-hit-by-second-online-banking-outage-this-month-across-asia-africa/"
+    ],
+    [
+     "TechCrunch",
+     "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert"
+    ],
+    [
+     "The Tribune",
+     "https://www.tribuneindia.com/news/business/standard-chartered-bank-hit-by-digital-banking-disruptions-across-asia"
+    ]
+   ]
+  },
+  {
+   "id": "taiwan-patrols",
    "tag": "World",
    "art": "border",
-   "place": "Bangladesh",
-   "lat": 23,
-   "lon": 88.9,
+   "place": "Taiwan",
+   "lat": 23.7,
+   "lon": 121,
    "side": "right",
-   "title": "Ousted leader Sheikh Hasina turned back at Bangladesh's border",
-   "short": "The former prime minister travelled from Delhi to the Petrapole crossing and says Bangladeshi authorities locked the gates. She faces a death sentence at home and says she will try again.",
+   "title": "US and Taiwan object after China checks ships east of the island",
+   "short": "China says it inspected 205 vessels in a four-day operation that ended on Saturday. Taipei calls it harassment and Washington calls it coercive. Beijing says it was exercising its jurisdiction and keeping shipping safe.",
    "long": [
-    "Sheikh Hasina tried to go home on Monday and did not get past the gate. The former Bangladeshi prime minister travelled from New Delhi through Kolkata to the Petrapole crossing, and says officials on the other side refused to let her in. She returned to Delhi the same day.",
-    "Hasina has lived in India since August 2024, when a student-led uprising ended her 15 years in power. She has since been sentenced to death in Bangladesh, a ruling she disputes. Monday also brought her first in-person press conference since she fled.",
-    "Dhaka has repeatedly asked India to extradite her. Hasina said she did not want to keep putting her hosts in the position of answering those requests.",
-    "The attempt stirred tension on both sides of the border. At least two people were reported killed in unrest in Bangladesh, and Indian police arrested three people near the crossing with firearms, saying they suspected a plan to harm her and her party workers."
+    "China's second law enforcement operation in the waters east of Taiwan is over, but the argument about it is growing. The transport ministry in Beijing said the operation ran from 23 to 26 December and inspected 205 passing vessels.",
+    "Taiwan condemned the patrols as harassment of ships that have a right to sail freely. Its coast guard sent boats to follow the Chinese vessels and told merchant crews by radio to ignore their orders. It also said the Chinese ships did not enter Taiwan's restricted waters.",
+    "On Sunday a US government spokesperson called the operation coercive and destabilising. Beijing gives a different reason: state news agency Xinhua reported that China sees the patrols as a necessary response to Japan and the Philippines announcing talks on a maritime boundary in the area.",
+    "Civilian patrol ships are less dramatic than military drills. One published analysis argues that this is the point, because repeated checks can slowly make Chinese control look routine without a shot being fired."
    ],
-   "world": "The episode strains ties between India and Bangladesh, a country of more than 170 million people that supplies much of the world's clothing. More unrest could affect factories and exports.",
-   "sg": "Many Bangladeshi workers keep Singapore's construction and shipyards running, and they will be worried about family at home. Singapore does not allow foreign political disputes to be carried on here.",
-   "you": "No direct effect on daily life. It may be weighing on people you meet, though, including Bangladeshi friends, colleagues and workers.",
+   "world": "Shipping lanes near Taiwan carry goods and chips for much of the world. If inspections became frequent, insurance costs and delays could rise even without open conflict.",
+   "sg": "Singapore depends on open sea lanes and has long supported freedom of navigation, while keeping good relations with both Beijing and Washington. Regular checks on merchant ships would affect a port city directly.",
+   "you": "Most of the world's advanced chips are made in Taiwan, so tension there matters to anyone who works with electronics or owns broad technology funds. Nothing suggests an immediate disruption. This is context, not financial advice.",
    "src": [
     [
-     "The Wire",
-     "https://m.thewire.in/article/south-asia/sheikh-hasina-arrives-at-bangladesh-border-turns-back-says-she-wasnt-allowed-to-enter"
+     "Focus Taiwan",
+     "https://focustaiwan.tw/politics/202612280006"
     ],
     [
-     "Anadolu",
-     "https://www.aa.com.tr/en/world/morning-briefing-dec-28-2026/4172888"
+     "Taipei Times",
+     "https://www.taipeitimes.com/News/taiwan/archives/2026/12/28/2003870208"
+    ],
+    [
+     "The Boston Report",
+     "https://thebostonreport.com/2026/12/28/taiwan-us-condemn-china-ship-inspections-east"
+    ],
+    [
+     "IndraStra",
+     "https://www.indrastra.com/2026/12/the-anaconda-strategy-how-china-is.html"
     ]
    ]
   },
   {
-   "id": "serbia",
+   "id": "us-storms",
    "tag": "World",
-   "art": "ballot",
-   "place": "Belgrade",
-   "lat": 44.8,
-   "lon": 20.5,
-   "side": "left",
-   "title": "Serbia elects a chemistry professor backed by its student movement",
-   "short": "Radomir Saičić has won the presidency with almost 85% of the vote in early official results. The former ruling party boycotted the election and turnout was low, so the margin overstates how united the country is.",
+   "art": "storm",
+   "place": "New York",
+   "lat": 40.7,
+   "lon": -74,
+   "side": "above",
+   "title": "Storms on both US coasts cut power and cancel about 1,000 flights",
+   "short": "A fast-strengthening storm brought snow, rain and high winds to the East Coast during the holiday rush. More than 400,000 homes and businesses lost power. Northern California is expecting more rain and snow on Tuesday.",
    "long": [
-    "A movement that began with students has put its candidate in Serbia's presidency. Radomir Saičić, a chemistry professor, took 84.75% of the vote according to preliminary official results covering 98.5% of polling stations.",
-    "The election came early because Aleksandar Vučić, who dominated Serbian politics for more than a decade, resigned in September before his second term was over. His Serbian Progressive Party boycotted the vote. With that boycott and low turnout, the result shows a clear win but not a full measure of national opinion.",
-    "Saičić has promised to be a president for everyone. One of the first tests will be establishing who was responsible for explosions at the Prva Iskra factory in Barič, which destroyed an important European producer of explosives. There has been speculation about Russian sabotage, which Moscow denies."
+    "Two storm systems disrupted travel at opposite ends of the United States on Monday. In the east, a nor'easter, a storm that moves up the Atlantic coast, brought heavy rain and wind to cities and deep snow to higher ground.",
+    "Parts of western Virginia received 18 to 20 inches of snow, or about half a metre, and drivers were stranded on highways for hours. More than 400,000 homes and businesses were without electricity at one point.",
+    "FlightAware counted more than 1,000 cancellations by Monday afternoon and thousands of delays. Airports from Miami to Boston were affected. Delta, United, American, JetBlue and Southwest have offered waivers for eligible passengers.",
+    "On the west coast, central and northern California also had heavy rain and snow, with more forecast for Tuesday."
    ],
-   "world": "Serbia has long balanced between the EU and Russia. A new president without ties to the old ruling party could shift that balance and influence stability across the Balkans.",
-   "sg": "Direct links are small. The wider point is that a student movement can move from protest to office quickly when trust in institutions falls.",
-   "you": "There is no practical impact, but it is worth knowing about: this result grew out of a movement led by university students.",
+   "world": "Holiday flight schedules have little slack, so disruption in a few large US airports can spread for days and reach international routes.",
+   "sg": "Direct flights between Singapore and the US could face knock-on delays, especially those using airports in the northeast. There were no specific reports of affected Singapore services in the sources used here.",
+   "you": "If you or someone you are meeting is flying through the US this week, check the flight status before leaving home and look for the airline's weather waiver, which may allow a free change.",
    "src": [
     [
-     "Euronews",
-     "https://euronews.com/2026/12/28/student-movement-backed-radomir-saicic-wins-serbian-presidency-vows-to-be-president-for-al"
+     "AP via WAVY",
+     "https://www.wavy.com/news/national/ap-us-news/ap-powerful-storms-bringing-heavy-rain-snow-to-the-east-and-west-us-coasts/"
     ],
     [
-     "AP via WTOP",
-     "https://wtop.com/national/2026/12/early-official-tally-confirms-student-candidate-saicic-won-serbia-presidency/"
+     "CNBC",
+     "https://www.cnbc.com/2026/12/28/noreaster-storms-us-east-west-coast.html"
     ],
     [
-     "TRT World",
-     "https://www.trtworld.com/article/e54ecfdac2a9"
+     "Yahoo Travel",
+     "https://travel.yahoo.com/advice/article/a-powerful-noreaster-is-disrupting-thousands-of-flights-heres-what-to-do-if-yours-is-delayed-or-canceled-192236894.html"
+    ],
+    [
+     "Matrix News",
+     "https://web.matrixnews.in/news/viwwvoa4wj3oa/storms-bring-heavy-snow-rain-and-outages-across-u-s-coasts"
     ]
    ]
   }
  ],
  "more": [
   [
-   "Sudan recalls its ambassador to Ethiopia, alleging Ethiopian aircraft took part in border attacks",
-   "Anadolu",
-   "https://www.aa.com.tr/en/world/morning-briefing-dec-28-2026/4172888"
+   "South Korea opens preparatory hearing in the impeachment trial of its chief justice",
+   "SBS News",
+   "https://news.sbs.co.kr/english/article.do?news_id=N1008913576"
   ],
   [
-   "Japan executes two death row inmates amid calls to abolish the penalty",
-   "inkl",
-   "https://www.inkl.com/news/latest-news-bulletin-december-28th-2026-morning"
+   "SK Hynix begins mass production of its next AI memory chip, HBM4E, ahead of schedule",
+   "Taipei Times",
+   "https://www.taipeitimes.com/News/biz/archives/2026/12/28/2003870184"
   ],
   [
-   "Finland reports another suspected airspace violation by a Russian plane",
-   "Euronews",
-   "https://www.euronews.com/video/2026/12/28/latest-news-bulletin-december-28th-2026-morning"
+   "Israel's prime minister promises a firm hand after violent protests in Tel Aviv",
+   "AP via Coeur d'Alene Press",
+   "https://cdapress.com/news/2026/dec/28/israels-eisenkot-vows-a-firm-hand-after-violent-anti-government-protests-and-other-mideast-news/"
   ],
   [
-   "Rain cools Singapore to about 26°C, with thundery showers forecast until 1 January",
-   "AsiaOne",
-   "https://www.asiaone.com/singapore/singapore-weather-till-new-year-day"
+   "Hong Kong police arrest five after a worker dies in a landslide at an unauthorised building site",
+   "The Standard",
+   "https://www.thestandard.com.hk/news/article/352555/Morning-Recap-December-29-2026"
   ],
   [
-   "Three new MRT stations open: Bedok South, Sungei Bedok and Xilin",
-   "Malay Mail",
-   "https://www.malaymail.com/news/singapore"
+   "Nearly 19,000 HDB flats will reach their minimum occupation period in 2027",
+   "Business Times via Beloud",
+   "https://www.beloud.com/news/154455136"
   ]
  ]
 }
