@@ -1,370 +1,327 @@
 {
- "updated": "Friday 1 January 2027, morning in Singapore",
+ "updated": "Saturday 2 January 2027, morning in Singapore",
  "stories": [
   {
-   "id": "iran-strike-options-oil",
+   "id": "us-israel-strike-iran",
    "tag": "World",
-   "art": "tanker",
+   "art": "radar",
    "place": "Tehran",
    "lat": 35.7,
    "lon": 51.4,
    "side": "right",
-   "title": "Oil jumps about 7% as Trump weighs new strikes on Iran",
-   "short": "US security officials met on Wednesday to discuss options for renewed attacks on Iran, according to people familiar with the talks. President Trump says he has not decided. Brent crude ended the year at about US$90 a barrel, up roughly 48% over 2026.",
+   "title": "US and Israel launch new strikes on Iran, and Iran fires missiles back",
+   "short": "President Trump announced the attack early this morning, Singapore time. Israel says it is a joint operation and that Iran has since launched missiles towards it. No casualty figures were available in the reports checked for this edition.",
    "long": [
-    "The last trading day of the year brought a sharp turn in oil. Brent, which had fallen earlier in the week, closed near US$90.33 on Thursday, a gain of about 7%. US crude rose almost 6% to around US$80.87.",
-    "The trigger was a report that officials had gone through military options at Trump's Mar-a-Lago estate. Business Recorder attributed this to two people with knowledge of the discussions. Iran said it was ready to return to full-scale war. South Korean broadcaster SBS reports that Trump said no decision had been made, and that Qatar and Oman were holding urgent talks to calm the situation.",
-    "There was also alarm at sea. Iran's army said seven ships had struck mines near the Strait of Hormuz overnight. A maritime information centre said it could not confirm any mine strikes, so that claim should be treated with caution.",
-    "Ole Hansen of Saxo Bank said thin holiday trading probably made the price move bigger. He still expects political risk to support oil as 2027 begins."
+    "This story is moving quickly, and early details may change. Explosions were first reported in Tehran and Mashhad, then in other cities including Bandar Abbas and Tabriz. At about 7.20am in Singapore, Trump said on Truth Social that the US had used missiles, aircraft and drones.",
+    "Israel's military said it was aiming at commanders, missile launch sites and air defences in central and western Iran. Sirens sounded across Israel as a precaution, and the military then said it had detected missiles coming from Iran.",
+    "An Axios reporter, citing unnamed sources, said Israel had tried to kill Iran's Supreme Leader, Mojtaba Khamenei. That has not been confirmed, and his condition is not known from the reports used here.",
+    "Trump threatened to destroy Iran's infrastructure and economy if it retaliated. Mohsen Rezaei, secretary of Iran's Supreme National Security Council, promised a stronger response than before. The attack came only about a day after Trump had said nothing was imminent."
    ],
-   "world": "A fresh round of fighting would threaten a route that carries a large share of the world's traded oil and gas. Even without an attack, the risk alone raises fuel, freight and insurance costs, and makes it harder for central banks to bring inflation down.",
-   "sg": "Singapore imports nearly all its energy and is a major refining and ship refuelling centre, so it feels both higher costs and disrupted routes. Local electricity tariffs have already risen this quarter because of dearer gas.",
-   "you": "Watch for an actual decision from Washington, and for independent confirmation of the mine reports. A big move on a quiet trading day can reverse quickly when markets reopen. This is context, not financial advice.",
+   "world": "The strikes reopen a war that began in February 2026 and had settled into a stalemate. The main risks are attacks on Gulf neighbours, and more danger to shipping through the Strait of Hormuz. Oil had already closed near US$90 a barrel on Thursday on fears of this step.",
+   "sg": "Singapore depends on imported energy and on open sea lanes, so a long conflict would reach fuel, power and freight costs. Flights between Asia, the Gulf and Europe may also be rerouted if airspace closes.",
+   "you": "Most large financial markets are shut for the weekend, so the first full reaction is likely on Monday. Rely on named officials and established newsrooms, because unverified video spreads fast at times like this. Anyone due to fly through the Gulf should check with the airline. This is context, not financial advice.",
    "src": [
     [
-     "Business Recorder",
+     "ABC News Australia live blog",
+     "https://www.abc.net.au/news/2027-01-02/explosions-heard-iran-tehran-mashhad-donald-trump-us/107551110"
+    ],
+    [
+     "The War Zone",
+     "https://www.twz.com/news-features/u-s-israel-launch-new-strikes-on-iran"
+    ],
+    [
+     "The Times of Israel, on Trump's earlier remark",
+     "https://www.timesofisrael.com/trump-says-iran-misbehaving-but-nothing-imminent-planned-against-it/"
+    ],
+    [
+     "Business Recorder, on Thursday's oil price",
      "https://www.brecorder.com/news/40456135/oil-surges-7-as-trump-weighs-resuming-iran-strikes"
-    ],
-    [
-     "SBS News",
-     "https://news.sbs.co.kr/english/article.do?news_id=N1008919129"
-    ],
-    [
-     "StockTitan, automated report",
-     "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026"
     ]
    ]
   },
   {
-   "id": "new-year-truce-mostly-holds",
+   "id": "ukraine-truce-expires",
    "tag": "World",
    "art": "winter",
    "place": "Kyiv",
    "lat": 50.45,
    "lon": 30.5,
    "side": "left",
-   "title": "Ukraine truce brings less fire, but both sides report breaches",
-   "short": "Fighting has eased since the New Year pause began, although Russia and Ukraine each accuse the other of breaking it. Ukrainian officials say a drone strike in Kharkiv killed a boy. A US and UAE-brokered prisoner exchange has now finished, with 1,400 people released in total.",
+   "title": "Ukraine's New Year truce ends with thousands of alleged breaches",
+   "short": "The 48-hour pause expired early on Saturday, Singapore time. Air raid alerts sounded in Kyiv around the deadline but were soon lifted. Another truce is planned for 6 to 8 January.",
    "long": [
-    "The two-day pause is due to end late on Friday, Ukrainian time. France 24's headline description was that it was largely holding. Russia's defence ministry acknowledged a lower intensity of fire along the front.",
-    "The counts of violations are far apart. Moscow listed 420 by Ukraine as of Thursday, while Ukraine reported 3,940 by Russia over 21 hours. The two sides may be counting different things, and neither figure has been independently verified in the reports used here.",
-    "The pause has not protected everyone. Officials in Kharkiv said a Russian drone hit a vehicle, killing a boy and wounding his father and another child. A Ukrainian military spokesman said drone attacks were continuing but that Russia had stopped using glide bombs.",
-    "In Belarus on Thursday, each side handed over 350 captured service members in the last stage of the exchange. The Moscow Times describes the truces and the swap as the only concrete results so far of American-led peace efforts."
+    "The pause brought no major air strikes, according to France 24 and AFP. It was still far from peaceful. Ukraine's army said Russian violations had killed six civilians and wounded 15.",
+    "Russia accused Ukraine of 4,007 breaches, mostly with drones and artillery. Ukraine counted 5,726 by Russia up to Friday morning. These are claims from the two sides, and the totals have not been independently verified in the reports used here.",
+    "No new attack had been reported when the article was written. After the earlier Christmas truce, by contrast, missiles hit Kyiv within about an hour.",
+    "Diplomacy continues. Ukrainian negotiator David Arakhamia said each side plans to release another 500 prisoners around 7 January. Kremlin aide Yuri Ushakov said more US-brokered talks could take place this month, while an American official said nothing was confirmed."
    ],
-   "world": "A partial truce shows that commanders can reduce the fighting when told to. It also shows how much a longer ceasefire would need neutral monitoring, because each side now relies on its own count.",
-   "sg": "Singapore has consistently backed the principle that borders should not be changed by force. A longer pause would help calm energy and food markets, but the gap between the two sides suggests no quick change for businesses here.",
-   "you": "Treat violation totals as claims, not measurements. A third holiday truce is planned around Orthodox Christmas, and whether it goes ahead will say more than the numbers from this one.",
+   "world": "Short truces and prisoner swaps are building a habit of limited cooperation. They do not settle the larger questions of territory and security. Renewed war in the Middle East could also draw American attention away from these talks.",
+   "sg": "Singapore has an interest in the rule that borders are not changed by force. A lasting pause would help steady grain, fertiliser and energy prices, but there is little sign of that yet.",
+   "you": "The next few nights matter, because they will show whether large attacks resume before the Orthodox Christmas pause. Judge progress by confirmed prisoner releases and scheduled talks, not by each side's violation count.",
    "src": [
     [
-     "The Moscow Times",
-     "https://www.themoscowtimes.com/2026/12/31/russia-and-ukraine-accuse-each-other-of-violating-new-years-ceasefire-as-a812647"
+     "France 24 and AFP via Yahoo News UK",
+     "https://uk.news.yahoo.com/russia-ukraine-accuse-other-violations-215901271.html"
     ],
     [
-     "France 24",
-     "https://www.france24.com/en/europe/20261231-live-new-year-s-ceasefire-between-ukraine-and-russia-begins-as-us-monitors"
+     "The National",
+     "https://www.thenationalnews.com/news/europe/2027/01/01/both-sides-allege-breaches-but-no-major-attacks-in-ukraine-russia-truce/"
     ],
     [
-     "UNITED24 Media (Ukrainian state-run)",
-     "https://united24media.com/war-in-ukraine/russia-violates-new-year-ceasefire-3940-times-in-21-hours-ukraine-reports-25732"
-    ],
-    [
-     "Kyiv Post",
-     "https://www.kyivpost.com/post/94306"
+     "LB.ua",
+     "https://en.lb.ua/news/2027/01/01/57216_ukraine-russia_new_year_truce.html"
     ]
    ]
   },
   {
-   "id": "cuba-intelligence-doubts",
-   "tag": "World",
-   "art": "radar",
-   "place": "Havana",
-   "lat": 23.1,
-   "lon": -82.4,
-   "side": "below",
-   "title": "US intelligence reports cast doubt on the case for striking Cuba",
-   "short": "CNN says a recent CIA assessment found that Cuba's home-made drones could not reach the continental United States. Reuters reports that US agencies have not concluded that Cuba is building missiles able to do so. Havana also denies that any negotiation is under way.",
-   "long": [
-    "Questions about this week's US strike now come from inside the American system. President Trump said the target was a secret programme for drones, missiles and underwater systems. CBS supported CNN's account of the CIA finding, citing two US officials. The reports do not rule out other weapons or secret evidence.",
-    "The White House has offered other explanations. NBC, citing two officials, said fears that explosive sea drones could disrupt shipping were a factor. Trump's letter to Congress called the action limited and mentioned no further planned strikes, but he has also said the US is not finished.",
-    "The two governments disagree on whether they are even talking. Trump said Secretary of State Marco Rubio had held very good talks. Cuba's deputy foreign minister, Carlos Fernández de Cossío, said there was communication but no negotiation.",
-    "On the ground, reporters saw soldiers and armoured vehicles in Havana on Thursday. The US has issued a security alert for travellers in the Caribbean. Democrats in Congress plan a vote next week on limiting the president's war powers."
-   ],
-   "world": "If the stated threat is not backed by US agencies, allies may be slower to support Washington next time. The dispute also tests how far a president can act without approval from Congress.",
-   "sg": "Small states depend on clear rules for the use of force, so the evidence matters well beyond the Caribbean. Direct trade effects on Singapore should be small unless shipping through the region is disrupted.",
-   "you": "The intelligence accounts rely on unnamed sources and may be incomplete. Next week's vote and any public hearing with Rubio should put more on the record. Travellers in the region should check airline and official advice, because flights remain limited.",
-   "src": [
-    [
-     "Yahoo News live updates",
-     "https://www.yahoo.com/news/politics/live/trump-says-he-ordered-us-to-launch-precision-strike-on-cuba-live-updates-143038679.html"
-    ],
-    [
-     "CNN",
-     "https://www.cnn.com/2026/12/30/politics/live-news/us-cuba-strikes-fallout"
-    ],
-    [
-     "UPI",
-     "https://www.upi.com/Top_News/World-News/2026/12/31/latam-cuba-no-negotiations-with-US/7721798695377"
-    ]
-   ]
-  },
-  {
-   "id": "pm-wong-new-year-cyber",
-   "tag": "Singapore",
-   "art": "data",
-   "place": "Singapore",
-   "lat": 1.35,
-   "lon": 103.8,
-   "side": "below",
-   "title": "PM Wong warns of a surge in cyberattacks in New Year message",
-   "short": "Prime Minister Lawrence Wong says December brought more cyber incidents than the previous four months combined. He warned that future attacks could aim to disrupt essential services. He also said the job market is softening and promised more help for new graduates.",
-   "long": [
-    "Cybersecurity took a prominent place in the Prime Minister's message for 2027. He said artificial intelligence is helping attackers find weak points and act on them faster and on a larger scale.",
-    "Most incidents so far have involved stolen personal data. The government's concern is that more harmful attacks could follow. Mr Wong said officers are working around the clock to protect critical systems and are helping companies to close gaps quickly.",
-    "On the economy, growth has been 5% or more for three years in a row, but he cautioned against expecting that pace to last. He pointed to US tariffs, stricter chip export controls and the effect of AI on entry-level work. Support will include retraining and help for graduates looking for jobs.",
-    "Mr Wong acknowledged that many households still feel the strain of living costs, without listing new measures. Singapore chairs ASEAN this year, which is also the 60th anniversary of both the group and National Service."
-   ],
-   "world": "Many governments face the same pressure from cheaper, faster attacks. As ASEAN chair, Singapore has a chance to push for closer regional cooperation on cyber defence and trade.",
-   "sg": "Companies that run essential services can expect closer attention to how quickly they fix known flaws. The warning on growth also prepares the public for a slower year after three strong ones.",
-   "you": "Turn on two-factor login, install updates promptly and be wary of unexpected messages that quote your personal details. For people entering engineering or technology, security skills and the ability to work well with AI tools look increasingly useful.",
-   "src": [
-    [
-     "Prime Minister's Office",
-     "https://www.pmo.gov.sg/newsroom/2027-new-year-message-by-pm-lawrence-wong/"
-    ],
-    [
-     "Mothership",
-     "https://mothership.sg/2026/12/pm-wong-2027-new-year-message/"
-    ],
-    [
-     "MustShareNews",
-     "https://mustsharenews.com/pm-wong-2027-new-year/"
-    ]
-   ]
-  },
-  {
-   "id": "wall-street-ends-2026",
-   "tag": "Tech and money",
-   "art": "markets",
-   "title": "US shares end 2026 with a fourth daily fall and a 6% annual gain",
-   "short": "The S&P 500 lost 0.9% on Thursday to finish at about 7,266. It gained roughly 6% for the year, well below the 16.4% rise in 2025. US markets are closed today and reopen on Monday.",
-   "long": [
-    "Wall Street closed the year quietly but lower. The Nasdaq fell 0.96% and the Dow dropped 0.88%. December was the S&P 500's fourth losing month in a row, which StockTitan says is the longest such run since 2011.",
-    "All three main indexes still rose over 2026. The S&P 500 added about 6.1%, the Nasdaq about 5.4% and the Dow about 3%.",
-    "Higher oil hurt companies that burn a lot of fuel. JetBlue fell about 13%, and cruise lines also slid. Energy was the only one of 11 sector funds tracked by StockTitan to rise. Chip shares lost ground, with Nvidia down 1.3% and Micron down 2.6%.",
-    "Bonds also came under pressure. The same report put the 10-year US government yield at 5.21%, up from 5.06% a day earlier. That report is produced automatically. The S&P 500 and Nasdaq closes match another source, but the yield could not be checked separately for this edition."
-   ],
-   "world": "Costlier oil and rising yields are a difficult mix, because one pushes up prices and the other makes borrowing dearer. If both continue, companies and governments will face tighter budgets early in 2027.",
-   "sg": "Global yields influence local mortgage and business loan rates, so relief for borrowers may be slow. Singapore investors with overseas shares will also feel swings in the US dollar.",
-   "you": "If you hold broad US funds, 2026 is a reminder that annual returns vary widely and that one year says little about the next. Comparing a fund with its own index is more useful than reacting to four days of falls. This is context, not financial advice.",
-   "src": [
-    [
-     "CNBC",
-     "https://www.cnbc.com/2026/12/30/stock-market-today-live-updates.html"
-    ],
-    [
-     "StockTitan, automated report",
-     "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026"
-    ],
-    [
-     "The Motley Fool",
-     "https://www.fool.com/coverage/stock-market-today/2026/12/31/stock-market-today-dec-31-nvidia-ends-2026-down-amid-ai-chip-probe-fallout/"
-    ]
-   ]
-  },
-  {
-   "id": "riyadh-missile-alert",
+   "id": "gaza-yemen-strikes",
    "tag": "World",
    "art": "hillcity",
-   "place": "Riyadh",
-   "lat": 24.7,
-   "lon": 46.7,
-   "side": "below",
-   "title": "Saudi-led coalition says it shot down a missile aimed at Riyadh",
-   "short": "The Houthis told people to leave a well-known tower in the Saudi capital on Thursday. Authorities issued an alert that was lifted about 10 minutes later. The coalition says it destroyed a ballistic missile heading for a commercial tower.",
+   "place": "Gaza",
+   "lat": 31.45,
+   "lon": 34.4,
+   "side": "left",
+   "title": "Strikes kill at least 14 in Gaza and six at a Yemeni port",
+   "short": "Israeli strikes killed at least 14 people in Gaza, including children, according to a news summary published on Friday. In Yemen, a strike on the port of al-Salif killed at least six. Houthi health officials blamed Saudi Arabia.",
    "long": [
-    "The conflict between Yemen's Houthis and Saudi Arabia reached the capital's business district on the last day of the year. The group named Al Majdoul Tower in its warning, according to Business Recorder.",
-    "The Saudi-led coalition said it intercepted the missile. The report used here mentions no casualties, and it does not include independent confirmation of the target.",
-    "The Houthis also said they were stepping up attacks on energy sites in Najran and Jazan, and on an Aramco pumping station east of Yanbu. Yanbu is a key export port on the Red Sea. The group has targeted office towers and energy facilities since July.",
-    "The effect on fuel supply is already visible. Middle East diesel exports probably fell to their lowest in several years in 2026 because of the danger to shipping."
+    "The dead in Gaza included a son of the mayor of Deir al-Balah. Israel said it was aiming at Hamas militants.",
+    "The second strike hit a port on Yemen's Red Sea coast. The accusation against Saudi Arabia comes from the health ministry run by the Houthis. The Saudi-led coalition said it had intercepted Houthi attacks.",
+    "The exchange follows Thursday's missile alert in Riyadh, when the coalition said it had shot down a missile fired at the Saudi capital.",
+    "These details come from one news summary, and this edition did not find a second full account. Casualty figures may change."
    ],
-   "world": "Attacks on a capital city raise the stakes for investors as well as residents. Pressure on Red Sea ports also weakens the main alternative to shipping oil through the Strait of Hormuz.",
-   "sg": "Airlines and shipping firms based in Singapore may need to adjust routes if alerts become frequent. Lower diesel exports from the Gulf can also support Asian refining margins while raising costs for transport users.",
-   "you": "Anyone flying through the Gulf should check for schedule changes close to departure. For readers interested in engineering, pipelines that avoid one risky strait are only as safe as the pumping stations along them.",
+   "world": "Several Middle East conflicts are now active at once, which makes each one harder to contain. Fighting near Red Sea ports adds to the danger on a route that links Asia and Europe.",
+   "sg": "Container ships serving Singapore may keep taking longer routes if the Red Sea stays unsafe. That ties up vessels and adds to delivery times and costs.",
+   "you": "Early casualty counts often come from authorities on one side, so check who is being quoted. Those who want to help can look for established relief organisations and confirm that an appeal is genuine before giving.",
    "src": [
     [
-     "Business Recorder",
+     "WHAV, national and world summary",
+     "https://whav.net/2027/01/01/jan-1-national-world-news-summary/"
+    ],
+    [
+     "Business Recorder, on the Riyadh alert",
      "https://www.brecorder.com/news/40456135/oil-surges-7-as-trump-weighs-resuming-iran-strikes"
     ]
    ]
   },
   {
-   "id": "us-copper-tariff",
-   "tag": "Tech and money",
-   "art": "factory",
-   "title": "Copper surges as the US sets a 15% tariff on refined imports",
-   "short": "The tariff starts on 1 January and is due to rise to 30% in 2028. US copper futures jumped about 10% on Thursday to roughly US$6.03 a pound. Ores, concentrates and scrap are not covered.",
-   "long": [
-    "Washington's decision caught the metal market by surprise at the end of the year. Prices rose worldwide, according to Yahoo Finance, with concern that supplies outside the US could tighten.",
-    "The tariff applies to refined copper, the processed metal used to make wire and components. Raw materials are exempt, which should favour companies that refine copper inside the US.",
-    "Mining shares responded at once. Freeport-McMoRan, a large US copper producer, gained about 12.5%, while Hudbay Minerals rose about 13%.",
-    "The full reports from CNBC, Quartz and Yahoo Finance were not opened for this edition, so possible exemptions for particular countries are not covered here."
-   ],
-   "world": "Copper is used in power grids, electric cars, buildings and data centres, so a higher price spreads through many industries. Buyers may also rush metal into or away from the US, which can distort prices elsewhere.",
-   "sg": "Singapore is a base for metal traders and electronics makers. Traders may benefit from price gaps between regions, while manufacturers and contractors could pay more for cable and parts.",
-   "you": "In hardware and power engineering, material costs can change a design, for example by making aluminium more attractive for some wiring. Commodity prices often overshoot after a surprise policy, so one day's jump is a weak guide. This is context, not financial advice.",
-   "src": [
-    [
-     "CNBC",
-     "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html"
-    ],
-    [
-     "Quartz",
-     "https://qz.com/copper-jumps-us-tariff-refined-copper-imports-123126"
-    ],
-    [
-     "Yahoo Finance",
-     "https://finance.yahoo.com/markets/commodities/articles/copper-prices-surge-worldwide-trump-103036201.html"
-    ],
-    [
-     "StockTitan, automated report",
-     "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026"
-    ]
-   ]
-  },
-  {
-   "id": "electricity-tariff-rise",
+   "id": "healthcare-hackers-ransom",
    "tag": "Singapore",
-   "art": "energy",
-   "title": "Electricity bills rise in Singapore as Middle East tension lifts gas prices",
-   "short": "The regulated household tariff goes up 7.3% from today until 31 March. That adds about S$7.86 a month for an average four-room HDB flat. Town gas also costs 4.1% more.",
+   "art": "hospital",
+   "place": "Singapore",
+   "lat": 1.35,
+   "lon": 103.8,
+   "side": "below",
+   "title": "Hackers demanded ransoms from Singapore healthcare providers, minister says",
+   "short": "Health Minister Ong Ye Kung says the healthcare system is under attack by hackers. Those affected did not negotiate or pay. Some personal information was taken, but core systems and records were reported to be intact.",
    "long": [
-    "Households supplied by SP Group now pay 30.68 cents per kilowatt-hour before GST, compared with 28.59 cents last quarter.",
-    "SP Group says the reason is higher natural gas prices between 1 October and 15 December, linked to tension in the Middle East. The Energy Market Authority also pointed to renewed attacks on energy sites and shipping.",
-    "The tariff uses average gas prices from the first two and a half months of the previous quarter. This means that Thursday's jump in oil is not reflected in the new rate. If fuel stays expensive, it could show up later.",
-    "Households can stay with the regulated tariff or switch to a retailer. Plans include fixed prices, a discount off the regulated rate, and prices that depend on the time of use."
+    "Mr Ong said on 31 December that no part of the sector had been spared, because public, private and social care providers are linked. He said AI tools have made attackers quicker and more capable.",
+    "The attacks so far have gone after systems that face the internet. The cases were reported to the police and the Ministry of Health. Some stolen information could still be leaked.",
+    "Security fixes will now be installed faster, and AI will be used to help test for weak points. Some online systems may be switched off for a time if they connect to core ones.",
+    "The report does not name the providers, or say how many people are affected. Mr Ong has asked Senior Minister of State Tan Kiat How to explain the measures in Parliament this month."
    ],
-   "world": "Countries that rely on imported gas are exposed to conflicts far from home. Repeated price shocks strengthen the case for solar power, storage and shared grids, although these take years to build.",
-   "sg": "Most of Singapore's electricity comes from imported natural gas, so there is little shelter from global prices. Higher utility costs also reach consumers indirectly through shops, food outlets and services.",
-   "you": "Compare a fixed-price plan with the regulated rate using the authority's comparison site, and check the contract length and exit fees. Air-conditioning is usually the best place to look for savings at home.",
+   "world": "Hospitals are attractive targets everywhere because they hold sensitive data and cannot easily stop work. Refusing to pay weakens the business model behind these attacks, although it may mean that some data is published.",
+   "sg": "Shared records make care smoother, but they also mean that one weak link can matter to many providers. Patients may see short interruptions to online services while systems are checked.",
+   "you": "If a message claims to be from a clinic, call the clinic on a number you already trust. The minister says government agencies never send payment links by message. For engineers, the lesson is to keep public-facing systems well separated from core records.",
    "src": [
     [
      "Mothership",
-     "https://mothership.sg/2026/12/electricity-tariffs-up/"
+     "https://mothership.sg/2026/12/healthcare-system-attack-ransom/"
     ]
    ]
   },
   {
-   "id": "chip-law-in-force-nvidia",
+   "id": "korea-record-chip-exports",
    "tag": "Tech and money",
    "art": "chip",
-   "title": "Nvidia closes a down year as the US chip export law takes effect",
-   "short": "The new American law blocking sales of the most advanced AI chips to China applies from 1 January. Nvidia shares fell 1.3% on Thursday to US$134.85 and ended 2026 lower. A Singapore court case over alleged chip transfers is adding to the attention.",
-   "long": [
-    "The Export Controls Modernization Act moves the ban into law, so changing it would need Congress and not only a new rule. Lawmakers passed it in December, and chip shares weakened before it came into force.",
-    "Nvidia finished far below its 52-week high of US$243.37. The Motley Fool reports order cancellations at some distributors and says the effect on revenue will not be clear until results early in 2027.",
-    "Singapore is part of the picture. Prosecutors here charged Megaspeed, a cloud firm and large regional buyer of Nvidia chips, on Monday over alleged illegal transfers. A charge is not a finding of guilt, and the case has yet to be decided.",
-    "Other chip companies fell as well on Thursday. AMD lost 1.4%, Broadcom 1.7% and Intel 1.9%."
-   ],
-   "world": "The rules are likely to split the AI hardware market further, with China relying more on its own designs. Suppliers elsewhere will have to prove more often where their products end up.",
-   "sg": "As a trading and data centre hub, Singapore has a strong interest in showing that its controls work. Firms that resell or host advanced servers should expect more detailed checks on customers and end users.",
-   "you": "For engineers, export rules now influence choices about hardware, cloud regions and who may access a system remotely. If you hold chip funds, check how much depends on a single company. This is context, not financial advice.",
-   "src": [
-    [
-     "The Motley Fool",
-     "https://www.fool.com/coverage/stock-market-today/2026/12/31/stock-market-today-dec-31-nvidia-ends-2026-down-amid-ai-chip-probe-fallout/"
-    ],
-    [
-     "CBS News",
-     "https://www.cbsnews.com/news/export-controls-modernization-act-ai-chips-china/"
-    ],
-    [
-     "Reuters via Investing.com",
-     "https://www.investing.com/news/stock-market-news/singapore-prosecutors-charge-megaspeed-in-case-linked-to-nvidia-chips-5104264"
-    ],
-    [
-     "ABC News Australia",
-     "https://www.abc.net.au/news/2026-12-28/singapore-charges-megaspeed-cloud-firm-nvidia-chip-smuggling/107540558"
-    ],
-    [
-     "StockTitan, automated report",
-     "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026"
-    ]
-   ]
-  },
-  {
-   "id": "banks-cyber-compensation",
-   "tag": "Singapore",
-   "art": "money",
-   "title": "Singapore banks promise to cover losses from breaches of their systems",
-   "short": "Customers will be compensated if money is lost because a bank's own cyber defences fail. The pledge also covers breaches at outside service providers used by the banks. Other losses will be judged case by case.",
-   "long": [
-    "The Association of Banks in Singapore set out the commitment in a statement on 30 December. It represents local and foreign banks licensed here.",
-    "The key question will be what caused the loss. If a bank or one of its suppliers was breached, the customer is to be compensated. In other cases, banks may consider a goodwill payment, with particular care for vulnerable customers.",
-    "Banks say they are using AI in security testing, applying software fixes more often and working more closely together. They may also add login checks, lower transfer limits or pause some online services if the risk rises.",
-    "The report used here gives no compensation amounts or time limits for claims."
-   ],
-   "world": "Clear promises on who pays can protect confidence in digital banking. They also give banks a stronger financial reason to check the security of their suppliers.",
-   "sg": "The statement follows a month in which the Prime Minister says cyber incidents rose sharply. Occasional service pauses may become part of normal banking if threats keep growing.",
-   "you": "The pledge is about breaches of bank systems, so do not assume it covers scams in which a customer approves a payment or gives away a password. Set transaction alerts, keep limits as low as is practical and report anything unusual to the bank at once.",
-   "src": [
-    [
-     "Mothership",
-     "https://mothership.sg/2026/12/spore-banks-will-compensate-customers-for-losses-arising-from-cybersecurity-breaches-abs/"
-    ]
-   ]
-  },
-  {
-   "id": "korea-cold-wave",
-   "tag": "World",
-   "art": "storm",
    "place": "Seoul",
    "lat": 37.55,
    "lon": 127.0,
    "side": "above",
-   "title": "South Korea starts 2027 in its fiercest cold spell of the season",
-   "short": "It felt close to minus 20 degrees Celsius in Seoul on New Year's morning. More than 25 cm of snow was forecast for parts of the west and south-west. Crowds still gathered to watch the first sunrise.",
+   "title": "South Korea's exports double in December as chip sales soar",
+   "short": "December exports rose 103.3% from a year earlier to US$141.3 billion. Chips brought in US$74.45 billion, more than half of the total. Exports for the whole of 2026 reached a record of about US$1.19 trillion.",
    "long": [
-    "Broadcaster SBS called it the strongest cold wave of the year. The heaviest snow was expected in parts of the Chungcheong and Jeolla regions and along the west coast.",
-    "The weather did not stop the traditional New Year sunrise gatherings, which drew people to viewing spots across the country.",
-    "There was also a change for drivers. The government lifted its price ceiling on petrol at midnight, and the change applies to petrol only. Officials expect petrol to become about 20 won cheaper.",
-    "The SBS summary was translated by AI, and this edition found no second detailed account of the forecast."
+    "The trade ministry published the figures on New Year's Day. Chip exports for the year roughly tripled to US$534.2 billion, as spending on AI data centres pushed up demand and prices for memory.",
+    "Price is a large part of the story. The contract price for a common type of DRAM memory averaged US$49 in the fourth quarter, compared with US$7.70 in 2025, according to Seoul Economic Daily.",
+    "Growth was broad but uneven. Exports other than chips rose 23%, while car exports slipped 1%. Fuel exports were worth more mainly because prices rose during the Middle East war, and volumes fell.",
+    "China remained the largest buyer, and sales to the US rose 92%. The ministry thinks South Korea became the world's fourth-largest exporter last year, but that is an estimate."
    ],
-   "world": "Severe cold raises demand for heating just as energy markets are nervous about the Middle East. Large gas buyers in North Asia compete for the same cargoes as the rest of the region.",
-   "sg": "Stronger winter demand in North Asia can lift the price of liquefied natural gas, which Singapore also buys. Flights to and from Korea could face delays if the snow is as heavy as forecast.",
-   "you": "Anyone travelling to Korea should allow extra time and check with the airline and local forecasts. Wind chill can make cold far more dangerous than the thermometer suggests, so layers and covered skin matter.",
+   "world": "The figures show how much of world trade growth now rests on AI spending. They also show a cost: expensive memory raises prices for phones, computers and servers everywhere.",
+   "sg": "South Korea's sales to ASEAN rose 77%, and Singapore is part of the same chip supply chain. Strong memory demand should help local factories and equipment suppliers, but it also exposes them to any sharp slowdown.",
+   "you": "Memory has a long history of booms followed by gluts, so separate growth in price from growth in volume. If you hold broad Asian or chip funds, check how much depends on a few memory makers. This is context, not financial advice.",
    "src": [
     [
-     "SBS News",
-     "https://news.sbs.co.kr/english/article.do?news_id=N1008919129"
+     "Seoul Economic Daily",
+     "https://en.sedaily.com/economy/2027/01/01/koreas-2026-exports-hit-record-119-trillion-on-chip-boom"
+    ],
+    [
+     "Free Malaysia Today",
+     "https://www.freemalaysiatoday.com/category/business/2027/01/01/south-korea-s-exports-more-than-doubled-in-december-on-ai-boom"
+    ],
+    [
+     "Aju Press",
+     "https://www.ajupress.com/view/20270101094709051"
+    ]
+   ]
+  },
+  {
+   "id": "cuba-open-to-dialogue",
+   "tag": "World",
+   "art": "border",
+   "place": "Havana",
+   "lat": 23.1,
+   "lon": -82.4,
+   "side": "below",
+   "title": "Cuba says it is open to dialogue after the US strike",
+   "short": "President Miguel Díaz-Canel says differences can be handled through respectful and serious dialogue. Former leader Raúl Castro, 95, called for unity in a New Year message. The US embassy has told Americans to consider leaving the island.",
+   "long": [
+    "The tone from Havana has softened a little since Monday's strike on a military shipyard. Deputy foreign minister Carlos Fernández de Cossío also spoke of potential for dialogue, after saying earlier that no negotiation was taking place.",
+    "President Trump says talks are happening and that more action could follow if they fail. He has not set out his demands in public, AFP reports.",
+    "The reason for the strike remains disputed. Trump said the site held drones that threatened the US. Cuba rejects that, and analysts have questioned it.",
+    "Inside Cuba, opposition activist Manuel Cuesta Morúa was moved to house arrest after 57 hours in detention. He was among seven activists and religious leaders held after the strike, and is accused of inciting crime."
+   ],
+   "world": "Talks would lower the risk of a wider conflict close to the US. With a much larger operation now under way in Iran, Washington is handling two military crises in the same week.",
+   "sg": "The direct economic effect here is small. The larger issue for a small state is whether force is used with clear evidence and within international law.",
+   "you": "The signs to look for are a named venue, a date or a mediator, since both sides describe the contact differently. Travellers to the Caribbean should read current official advice before setting off.",
+   "src": [
+    [
+     "AFP via CP24",
+     "https://www.cp24.com/news/world/2027/01/01/castro-urges-cuban-unity-in-first-message-after-us-strike/"
+    ],
+    [
+     "WHAV, national and world summary",
+     "https://whav.net/2027/01/01/jan-1-national-world-news-summary/"
+    ],
+    [
+     "Spectrum News",
+     "https://spectrumlocalnews.com/tx/austin/international/2027/01/01/cuba-signals-potential-for-dialogue-after-u-s--strikes"
+    ]
+   ]
+  },
+  {
+   "id": "police-eservices-breach",
+   "tag": "Singapore",
+   "art": "data",
+   "title": "Two Singapore police online services exposed personal data",
+   "short": "More than 200 people had personal information accessed through two police systems. Police blame a setup error by the vendor and say the gap is fixed. Names, birth dates and NRIC numbers were among the details exposed.",
+   "long": [
+    "The services are EDDIES, which handles driver records, and SONAR, a reporting platform for suspicious transactions. Police noticed unusually heavy traffic on 26 December.",
+    "Both were accessed on 25 and 26 December. Investigators also found earlier access to EDDIES on 5 October and 3 December.",
+    "Some driving licence details were exposed through EDDIES, including suspension records. SONAR revealed some email and company addresses. Police say other data on the two systems, and their other online services, were not affected.",
+    "Those affected are being contacted by email and SMS. The count comes from early findings and could change."
+   ],
+   "world": "Many serious leaks begin with a wrong setting and not a clever attack. Organisations everywhere rely on vendors, so checking a supplier's work is now a basic part of security.",
+   "sg": "The case adds to a difficult month for public trust in digital services. Private organisations were also told to stop using NRIC numbers to verify identity by 31 December, which makes a leaked number less useful.",
+   "you": "Never treat someone as genuine only because they know your NRIC number or birth date. For people who build software, this is a reminder to review access settings, limit request rates and set alerts for unusual traffic.",
+   "src": [
+    [
+     "Mothership",
+     "https://mothership.sg/2026/12/singapore-police-eservices-data-breach/"
+    ],
+    [
+     "Little Big Red Dot, on the NRIC change",
+     "https://littlebigreddot.com/what-changes-singapore-1-january-2027/"
+    ]
+   ]
+  },
+  {
+   "id": "us-bans-chinese-cars",
+   "tag": "Tech and money",
+   "art": "factory",
+   "title": "US law shuts out Chinese cars until at least 2042",
+   "short": "President Trump signed the Connected Vehicle Security Act on 30 December. It bars the import, manufacture and sale of Chinese vehicles and related technology in the US. Beijing says the ban goes against fair competition.",
+   "long": [
+    "The law also covers vehicles from Russia, Iran and North Korea. The Commerce Department can extend it without a fixed limit, and heavy trucks and buses from China are covered by 2032.",
+    "Support in Congress was broad. The Senate passed the bill unanimously, and the House approved it by 405 votes to 7. Lawmakers pointed to national security and jobs.",
+    "High tariffs already kept Chinese cars out of the US in practice. The change is that a policy which a president could adjust is now written into law.",
+    "China's foreign ministry told Washington to stop turning trade into politics, and said it would protect its companies."
+   ],
+   "world": "Carmakers will increasingly need separate software, sensors and suppliers for different markets. Chinese brands are likely to push harder in Southeast Asia, Europe and Latin America.",
+   "sg": "Singapore's car buyers are not directly affected, and more competition for Asian customers could help them. Electronics suppliers based here may need to show where parts and code come from.",
+   "you": "Modern cars are connected computers, which is why data rules now shape the industry. Engineers working on connected products should expect more questions about the origin of components. This is context, not financial advice.",
+   "src": [
+    [
+     "Mothership",
+     "https://mothership.sg/2026/12/trump-law-ban-chinese-cars/"
+    ]
+   ]
+  },
+  {
+   "id": "erp2-new-year-changes",
+   "tag": "Singapore",
+   "art": "homes",
+   "title": "Singapore switches to satellite road charging as new rules begin",
+   "short": "ERP 2 replaced gantry charging on 1 January, and every Singapore-registered vehicle now needs an on-board unit. CPF rates rose for many workers aged above 55 to 65. MediSave limits for chronic care also went up.",
+   "long": [
+    "The Land Transport Authority expects to remove or alter all 95 gantries by June. Foreign vehicles without a unit pay a flat daily fee on days when ERP applies: S$3 for motorcycles and S$10 for others.",
+    "Driving rules are tighter. A first suspension now comes at 18 demerit points within 24 months, down from 24 points, and it lasts four months.",
+    "Total CPF contributions rose to 35.5% for workers aged above 55 to 60, and to 26% for those above 60 to 65. These rates apply to wages above S$750. Rates for those aged 55 and below did not change.",
+    "The basic MediSave limit for chronic and preventive care is now S$700 a year, up from S$500. People with complex chronic conditions can use up to S$1,000."
+   ],
+   "world": "Few places run satellite-based charging across a whole city, so other governments will study how it performs. The main tests are accuracy, cost and public confidence about location data.",
+   "sg": "The new system gives planners more flexibility than fixed gantries, which could later support different ways of pricing road use. Higher CPF contributions build retirement savings, but slightly reduce take-home pay for older workers.",
+   "you": "Drivers should check that the unit works and compare the first few charges with the published rates. Workers aged above 55 can look at the January payslip to see the new CPF split.",
+   "src": [
+    [
+     "Land Transport Authority",
+     "https://www.lta.gov.sg/content/ltagov/en/newsroom/2026/12/news-releases/erp-2-transition-from-1-jan-27.html"
+    ],
+    [
+     "Little Big Red Dot",
+     "https://littlebigreddot.com/what-changes-singapore-1-january-2027/"
+    ]
+   ]
+  },
+  {
+   "id": "california-storms",
+   "tag": "World",
+   "art": "storm",
+   "place": "Los Angeles",
+   "lat": 34.05,
+   "lon": -118.25,
+   "side": "above",
+   "title": "Severe storms bring floods and a tornado to California",
+   "short": "Los Angeles was told to expect up to 10 inches of rain, or about 25 cm. A tornado touched down near the city on Thursday. Mudslides have closed roads further north.",
+   "long": [
+    "Snow is the main threat at higher levels. Some mountain areas could receive between 6 and 12 feet by the end of the week, or roughly 1.8 to 3.7 metres.",
+    "The Rose Parade in Pasadena was postponed because of wind and flood risks, which the report calls unprecedented for a storm. It is now due to start at 8am on Saturday in California, which is midnight in Singapore.",
+    "The report used here gives no figures for injuries or damage. Conditions may have changed since it was published on Friday."
+   ],
+   "world": "California is a centre for technology, ports and farming, so long disruption there can spread. Heavy snow also has a benefit, because it stores water for the dry months.",
+   "sg": "Direct effects on Singapore should be limited to possible delays for flights and cargo through the US west coast.",
+   "you": "Anyone travelling to California should check flights and road closures, and avoid driving through floodwater. A single storm does not prove a climate trend, but it does test how well drains, slopes and power lines are built.",
+   "src": [
+    [
+     "WHAV, national and world summary",
+     "https://whav.net/2027/01/01/jan-1-national-world-news-summary/"
     ]
    ]
   }
  ],
  "more": [
   [
-   "US report says China is still preparing for a possible invasion of Taiwan",
-   "Mothership",
-   "https://mothership.sg/2026/12/china-taiwan-us-annual-report/"
+   "What US intelligence agencies told Congress about Cuba after the strike",
+   "PBS News",
+   "https://www.pbs.org/newshour/politics/read-what-intelligence-agencies-told-congress-about-cuba-after-u-s-strikes"
   ],
   [
-   "UK and France decline to back the US strikes on Cuba at the United Nations",
-   "Mothership",
-   "https://mothership.sg/2026/12/uk-france-cuba-unsc/"
+   "Questions over betting linked to the strike on Cuba",
+   "Al Jazeera",
+   "https://www.aljazeera.com/news/2027/1/1/betting-on-the-cuba-strike-what-we-know"
   ],
   [
-   "More than 2,000 people under investigation after a month of police operations in Singapore",
-   "Mothership",
-   "https://mothership.sg/2026/12/2026-year-end-police-enforcement/"
+   "AI and chip demand expected to support Japan's recovery in 2027",
+   "The Nation Thailand",
+   "https://www.nationthailand.com/news/world/40075321"
   ],
   [
-   "Around 60 bus commuters in Singapore warned over nuisance behaviour since September",
-   "Mothership",
-   "https://mothership.sg/2026/12/bus-nuisance-behaviour/"
+   "Opinion: why 2027 could bring a backlash against AI",
+   "SiliconANGLE",
+   "https://siliconangle.com/2027/01/01/2027-will-be-the-year-of-the-ai-backlash/"
   ],
   [
-   "The Philippines and the rest of the world welcome 2027",
-   "GMA News",
-   "https://www.gmanetwork.com/news/topstories/nation/1014225/live-updates-philippines-world-welcome-new-year-2027/story/"
+   "Singapore welcomes 2027 with fireworks and drone shows",
+   "CNA via Kiosk",
+   "https://kiosknews.app/article/130386960eff1ab6"
   ]
  ]
 }
